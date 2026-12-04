@@ -227,6 +227,19 @@
   .ptag.tier-cn{background:#FEF9C3;color:#854D0E}
   .ptag.tier-ed{background:#F1F5F9;color:#475569}
 
+  /* ===== 可观测画像标签 ===== */
+  .pub-obsv{
+    display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:10px;
+    padding-top:9px;border-top:1px dashed rgba(15,42,74,.14);
+  }
+  .obsv{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;line-height:1.5}
+  .obsv-k{color:#94A3B8;font-weight:600;letter-spacing:.02em}
+  .obsv-v{padding:2px 8px;border-radius:4px;font-weight:600;background:#F1F5F9;color:#334155}
+  .obsv-v.obj{background:#E0F2FE;color:#0369A1}
+  .obsv-v.pnt{background:#FCE7F3;color:#BE185D}
+  .obsv-v.tec{background:#DCEFE0;color:#15803D}
+  .obsv-v.gol{background:#FEF3C7;color:#B45309}
+
   /* ===== News ===== */
   #news{background:var(--bg-alt)}
   .news-list{display:flex;flex-direction:column;gap:14px}
@@ -385,6 +398,10 @@
       <div class="pub-authors">Shengrui Lin, Longlong Zhu, Xiang Chen, Linying Zheng, Hongyang Du, Dezhang Kong, <strong>Xuan Liu</strong>, Jianshan Zhang, Xu Yang, Hongyan Liu, Dong Zhang, Chunming Wu, Xun Yi, Ibrahim Khalil, Albert Y. Zomaya, Muhammad Khurram Khan</div>
       <div class="pub-venue">Computer Science Review, 63, February 2027</div>
       <div class="pub-tags"><span class="ptag tag-topic">Survey</span><span class="ptag tier-sci">SCI</span><span class="ptag pdf">PDF</span></div>
+      <div class="pub-obsv">
+        <span class="obsv"><span class="obsv-k">对象</span><span class="obsv-v obj">网络系统</span></span>
+        <span class="obsv"><span class="obsv-k">技术</span><span class="obsv-v tec">eBPF、可编程网络</span></span>
+      </div>
     </div>
     <div class="pub-year">2026</div>
     <div class="pub">
@@ -392,12 +409,24 @@
       <div class="pub-authors">Xiaodong Zang, Zilong Zheng, <strong>Xuan Liu</strong>, Gong Jian, Hongtao Sun, Qiang Gao</div>
       <div class="pub-venue">Journal of Network and Computer Applications, 257, 104632, November 2026</div>
       <div class="pub-tags"><span class="ptag tag-topic">APT Detection</span><span class="ptag tier-c">CCF C</span><span class="ptag pdf">PDF</span></div>
+      <div class="pub-obsv">
+        <span class="obsv"><span class="obsv-k">对象</span><span class="obsv-v obj">工业物联网系统</span></span>
+        <span class="obsv"><span class="obsv-k">观测点</span><span class="obsv-v pnt">异常流量、实体交互图</span></span>
+        <span class="obsv"><span class="obsv-k">技术</span><span class="obsv-v tec">图学习</span></span>
+        <span class="obsv"><span class="obsv-k">目标</span><span class="obsv-v gol">安全性</span></span>
+      </div>
     </div>
     <div class="pub">
       <div class="pub-title">TurboPlan: Taming Resource-Optimal and Timely Data Plane Offloading by Reducing Task Copies</div>
       <div class="pub-authors">Linying Zheng, Jiashuo Yu, Longlong Zhu, Jitang Niu, Jialu Tian, Dezhang Kong, Hongyan Liu, Jianshan Zhang, <strong>Xuan Liu</strong>, Dong Zhang, Chunming Wu, Xiang Chen</div>
       <div class="pub-venue">IEEE RTSS 2026</div>
       <div class="pub-tags"><span class="ptag tag-topic">Offloading</span><span class="ptag tier-a">CCF A</span></div>
+      <div class="pub-obsv">
+        <span class="obsv"><span class="obsv-k">对象</span><span class="obsv-v obj">网络系统</span></span>
+        <span class="obsv"><span class="obsv-k">观测点</span><span class="obsv-v pnt">任务副本、资源占用</span></span>
+        <span class="obsv"><span class="obsv-k">技术</span><span class="obsv-v tec">数据面可编程、运行时调度</span></span>
+        <span class="obsv"><span class="obsv-k">目标</span><span class="obsv-v gol">可靠性</span></span>
+      </div>
     </div>
     <div class="pub">
       <div class="pub-title">Pythia: Taming Accurate Power Consumption Profiling for In-Network Computing</div>
