@@ -250,22 +250,40 @@
     font-weight:700;color:var(--navy);letter-spacing:.05em;
     text-transform:uppercase;font-size:11px;margin-right:4px;
   }
-  .obsv-legend .lg-hl{
+  .obsv-legend .lg-word{
     font-style:normal;font-weight:800;font-size:13px;
     letter-spacing:.02em;text-transform:none;
-    background:linear-gradient(100deg,#0EA5A4,#2DD4BF,#22D3EE,#5EEAD4,#0EA5A4);
     background-size:250% auto;
     -webkit-background-clip:text;background-clip:text;
     -webkit-text-fill-color:transparent;color:transparent;
-    filter:drop-shadow(0 0 6px rgba(45,212,191,.5));
     animation:lgShine 4.5s linear infinite;
+  }
+  .lg-word.w0{
+    background-image:linear-gradient(100deg,#0EA5A4,#2DD4BF,#22D3EE,#5EEAD4,#0EA5A4);
+    filter:drop-shadow(0 0 6px rgba(45,212,191,.55));animation-delay:0s;
+  }
+  .lg-word.w1{
+    background-image:linear-gradient(100deg,#0284C7,#38BDF8,#7DD3FC,#0EA5E9,#0284C7);
+    filter:drop-shadow(0 0 6px rgba(56,189,248,.5));animation-delay:.28s;
+  }
+  .lg-word.w2{
+    background-image:linear-gradient(100deg,#BE185D,#EC4899,#F9A8D4,#DB2777,#BE185D);
+    filter:drop-shadow(0 0 6px rgba(236,72,153,.45));animation-delay:.56s;
+  }
+  .lg-word.w3{
+    background-image:linear-gradient(100deg,#15803D,#22C55E,#86EFAC,#16A34A,#15803D);
+    filter:drop-shadow(0 0 6px rgba(34,197,94,.45));animation-delay:.84s;
+  }
+  .lg-word.w4{
+    background-image:linear-gradient(100deg,#B45309,#F59E0B,#FCD34D,#D97706,#B45309);
+    filter:drop-shadow(0 0 6px rgba(245,158,11,.45));animation-delay:1.12s;
   }
   @keyframes lgShine{
     0%{background-position:0% center}
     100%{background-position:250% center}
   }
   @media (prefers-reduced-motion:reduce){
-    .obsv-legend .lg-hl{animation:none;background-position:0% center}
+    .obsv-legend .lg-word{animation:none;background-position:0% center}
   }
 
 
@@ -423,11 +441,11 @@
     <p class="section-lead">Complete publication list (2017–2027). Citation metrics on <a href="https://scholar.google.com/citations?user=N95MHnkAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>.</p>
 
     <div class="obsv-legend">
-      <span class="lg-k"><em class="lg-hl">Observability</em> Profile</span>
-      <span class="obsv-v obj">Object</span>
-      <span class="obsv-v pnt">Signal</span>
-      <span class="obsv-v tec">Technique</span>
-      <span class="obsv-v gol">Objective</span>
+      <span class="lg-k"><em class="lg-word w0">Observability</em> Profile:</span>
+      <span class="lg-word w1">Object</span>
+      <span class="lg-word w2">Signal</span>
+      <span class="lg-word w3">Technique</span>
+      <span class="lg-word w4">Objective</span>
     </div>
     <div class="pub-year">2027</div>
     <div class="pub">
@@ -438,7 +456,7 @@
       <div class="pub-obsv">
         <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Network Systems</span></span>
         <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Packets & Flows</span></span>
-        <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">eBPF &middot; Programmable Networks</span></span>
+        <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">eBPF</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Security</span></span>
       </div>
     </div>
@@ -475,7 +493,7 @@
       <div class="pub-obsv">
         <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Network Systems</span></span>
         <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Power Consumption &middot; Task Execution</span></span>
-        <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">P4 &middot; metric</span></span>
+        <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">P4 &middot; Metrics</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Performance</span></span>
       </div>
     </div>
@@ -499,7 +517,7 @@
       <div class="pub-obsv">
         <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Network Systems</span></span>
         <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Packets & Flows</span></span>
-        <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">sketch &middot; P4</span></span>
+        <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Sketches &middot; P4</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Accuracy</span></span>
       </div>
     </div>
@@ -511,7 +529,7 @@
       <div class="pub-obsv">
         <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Network Systems</span></span>
         <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Forwarding Tables &middot; Packets & Flows</span></span>
-        <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">SDN</span></span>
+        <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Packet Injection</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Security</span></span>
       </div>
     </div>
@@ -547,7 +565,7 @@
       <div class="pub-obsv">
         <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Network Systems</span></span>
         <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Packets & Flows</span></span>
-        <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">sketch &middot; INT</span></span>
+        <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Sketches &middot; INT</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Accuracy</span></span>
       </div>
     </div>
@@ -620,7 +638,7 @@
       <div class="pub-obsv">
         <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Network Systems</span></span>
         <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Packets & Flows</span></span>
-        <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">eBPF &middot; sketch</span></span>
+        <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">eBPF &middot; Sketches</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Performance</span></span>
       </div>
     </div>
@@ -632,7 +650,7 @@
       <div class="pub-obsv">
         <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Network Systems</span></span>
         <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Packets & Flows</span></span>
-        <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">sketch &middot; P4</span></span>
+        <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Sketches &middot; P4</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Accuracy</span></span>
       </div>
     </div>
@@ -728,7 +746,7 @@
       <div class="pub-obsv">
         <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Network Systems</span></span>
         <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Register Resources &middot; Packets & Flows</span></span>
-        <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">sketch &middot; P4</span></span>
+        <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Sketches &middot; P4</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Accuracy</span></span>
       </div>
     </div>
@@ -765,7 +783,7 @@
       <div class="pub-obsv">
         <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Network Systems</span></span>
         <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Packets & Flows</span></span>
-        <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">sketch</span></span>
+        <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Sketches</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Performance</span></span>
       </div>
     </div>
@@ -789,7 +807,7 @@
       <div class="pub-obsv">
         <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Network Systems</span></span>
         <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Packets & Flows</span></span>
-        <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">sketch &middot; P4</span></span>
+        <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Sketches &middot; P4</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Performance</span></span>
       </div>
     </div>
@@ -813,7 +831,7 @@
       <div class="pub-obsv">
         <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Network Systems</span></span>
         <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Latency</span></span>
-        <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">trace</span></span>
+        <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Tracing</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Performance</span></span>
       </div>
     </div>
@@ -825,7 +843,7 @@
       <div class="pub-obsv">
         <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Network Systems</span></span>
         <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Forwarding Tables</span></span>
-        <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">SDN</span></span>
+        <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Flow Table Monitoring</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Security</span></span>
       </div>
     </div>
@@ -861,7 +879,7 @@
       <div class="pub-obsv">
         <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Network Systems</span></span>
         <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Packets & Flows &middot; Task Execution</span></span>
-        <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">sketch &middot; P4</span></span>
+        <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Sketches &middot; P4</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Reliability</span></span>
       </div>
     </div>
@@ -885,7 +903,7 @@
       <div class="pub-obsv">
         <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Network Systems</span></span>
         <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Packets & Flows</span></span>
-        <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">sketch &middot; DPU</span></span>
+        <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Sketches &middot; DPU</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Performance</span></span>
       </div>
     </div>
@@ -910,7 +928,7 @@
       <div class="pub-obsv">
         <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Network Systems</span></span>
         <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Packets & Flows</span></span>
-        <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">sketch &middot; P4</span></span>
+        <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Sketches &middot; P4</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Security</span></span>
       </div>
     </div>
@@ -970,7 +988,7 @@
       <div class="pub-obsv">
         <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Network Systems</span></span>
         <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Topology & Links</span></span>
-        <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">SDN</span></span>
+        <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Path Verification</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Security</span></span>
       </div>
     </div>
