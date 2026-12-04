@@ -321,7 +321,6 @@
   }
   .ptag.pdf{background:#FFE7DD;color:#C2410C}
   .ptag.code{background:#DCFCE7;color:#166534}
-  .ptag.tag-topic{background:#EEF2F7;color:#334155}
   .ptag.tier-a{background:#FEE2E2;color:#B91C1C;font-weight:700}
   .ptag.tier-b{background:#FFEDD5;color:#C2410C}
   .ptag.tier-c{background:#E0E7FF;color:#3730A3}
@@ -329,6 +328,66 @@
   .ptag.tier-pre{background:#F3E8FF;color:#7E22CE}
   .ptag.tier-cn{background:#FEF9C3;color:#854D0E}
   .ptag.tier-ed{background:#F1F5F9;color:#475569}
+
+  /* ===== 可观测画像标签 ===== */
+  .pub-obsv{
+    display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:10px;
+    padding-top:9px;border-top:1px dashed rgba(15,42,74,.14);
+  }
+  .obsv{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;line-height:1.5}
+  .obsv-k{color:#94A3B8;font-weight:600;letter-spacing:.02em}
+  .obsv-v{padding:2px 8px;border-radius:4px;font-weight:600;background:#F1F5F9;color:#334155}
+  .obsv-v.obj{background:#E0F2FE;color:#0369A1}
+  .obsv-v.pnt{background:#FCE7F3;color:#BE185D}
+  .obsv-v.tec{background:#DCEFE0;color:#15803D}
+  .obsv-v.gol{background:#FEF3C7;color:#B45309}
+
+  /* 图例 */
+  .obsv-legend{
+    display:flex;flex-wrap:wrap;align-items:center;gap:7px 14px;
+    margin:24px 0 20px;padding:13px 18px;
+    background:#F8FAFC;border:1px solid var(--border);border-radius:8px;
+    font-size:11.5px;line-height:1.6;
+  }
+  .obsv-legend .lg-k{
+    font-weight:700;color:var(--navy);letter-spacing:.05em;
+    text-transform:uppercase;font-size:11px;margin-right:4px;
+  }
+  .obsv-legend .lg-word{
+    font-style:normal;font-weight:800;font-size:13px;
+    letter-spacing:.02em;text-transform:none;
+    background-size:250% auto;
+    -webkit-background-clip:text;background-clip:text;
+    -webkit-text-fill-color:transparent;color:transparent;
+    animation:lgShine 4.5s linear infinite;
+  }
+  .lg-word.w0{
+    background-image:linear-gradient(100deg,#0EA5A4,#2DD4BF,#22D3EE,#5EEAD4,#0EA5A4);
+    filter:drop-shadow(0 0 6px rgba(45,212,191,.55));animation-delay:0s;
+  }
+  .lg-word.w1{
+    background-image:linear-gradient(100deg,#0284C7,#38BDF8,#7DD3FC,#0EA5E9,#0284C7);
+    filter:drop-shadow(0 0 6px rgba(56,189,248,.5));animation-delay:.28s;
+  }
+  .lg-word.w2{
+    background-image:linear-gradient(100deg,#BE185D,#EC4899,#F9A8D4,#DB2777,#BE185D);
+    filter:drop-shadow(0 0 6px rgba(236,72,153,.45));animation-delay:.56s;
+  }
+  .lg-word.w3{
+    background-image:linear-gradient(100deg,#15803D,#22C55E,#86EFAC,#16A34A,#15803D);
+    filter:drop-shadow(0 0 6px rgba(34,197,94,.45));animation-delay:.84s;
+  }
+  .lg-word.w4{
+    background-image:linear-gradient(100deg,#B45309,#F59E0B,#FCD34D,#D97706,#B45309);
+    filter:drop-shadow(0 0 6px rgba(245,158,11,.45));animation-delay:1.12s;
+  }
+  @keyframes lgShine{
+    0%{background-position:0% center}
+    100%{background-position:250% center}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .obsv-legend .lg-word{animation:none;background-position:0% center}
+  }
 
   /* ===== News ===== */
   #news{background:var(--bg-alt)}
@@ -767,36 +826,73 @@
   <div class="section-inner">
     <div class="section-kicker">Publications</div>
     <p class="section-lead">Selected recent publications. <a href="publications.html">See the full list (67+)</a>.</p>
+    <div class="obsv-legend">
+      <span class="lg-k"><em class="lg-word w0">Observability</em> Profile:</span>
+      <span class="lg-word w1">Object</span>
+      <span class="lg-word w2">Signal</span>
+      <span class="lg-word w3">Technique</span>
+      <span class="lg-word w4">Objective</span>
+    </div>
     <div class="pub-year">2026</div>
     <div class="pub">
       <div class="pub-title">TurboPlan: Taming Resource-Optimal and Timely Data Plane Offloading by Reducing Task Copies</div>
       <div class="pub-authors">Linying Zheng, Jiashuo Yu, Longlong Zhu, Jitang Niu, Jialu Tian, Dezhang Kong, Hongyan Liu, Jianshan Zhang, <strong>Xuan Liu</strong>, Dong Zhang, Chunming Wu, Xiang Chen</div>
       <div class="pub-venue">IEEE RTSS 2026</div>
-      <div class="pub-tags"><span class="ptag tag-topic">Offloading</span><span class="ptag tier-a">CCF A</span></div>
+      <div class="pub-tags"><span class="ptag tier-a">CCF A</span></div>
+      <div class="pub-obsv">
+        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Network Systems</span></span>
+        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Task Replicas &middot; Resource Usage</span></span>
+        <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">P4 &middot; Runtime Scheduling</span></span>
+        <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Reliability</span></span>
+      </div>
     </div>
     <div class="pub">
       <div class="pub-title"><a href="https://www.usenix.org/system/files/nsdi26-chen-xiang.pdf" target="_blank" rel="noopener">SketchPipe: Toward Accurate Sketch-Based Network Measurement on Multi-Pipeline Switches with Splitless Sketch Placement</a></div>
       <div class="pub-authors">Xiang Chen, Longlong Zhu, Linying Zheng, Hongyang Du, Dong Zhang, Jianshan Zhang, <strong>Xuan Liu</strong>, Qun Huang, Dusit Niyato, Haifeng Zhou, Chunming Wu, Hongyan Liu, Kui Ren</div>
       <div class="pub-venue">NSDI 2026</div>
-      <div class="pub-tags"><span class="ptag tag-topic">Network Measurement</span><span class="ptag tier-a">CCF A</span><span class="ptag pdf">PDF</span></div>
+      <div class="pub-tags"><span class="ptag tier-a">CCF A</span><span class="ptag pdf">PDF</span></div>
+      <div class="pub-obsv">
+        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Network Systems</span></span>
+        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Packets & Flows</span></span>
+        <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Sketches &middot; P4</span></span>
+        <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Accuracy</span></span>
+      </div>
     </div>
     <div class="pub">
       <div class="pub-title">When Address Learning Goes Wrong: Inducing Forwarding Loops and DoS Amplification in SDN</div>
       <div class="pub-authors">Dezhang Kong, Yilun Zhang, Zekun Xie, Ningpeng Zheng, Shi Lin, Zhenhua Xu, Minghao Li, Zhebo Wang, Xiang Chen, Changting Lin, Dong Zhang, <strong>Xuan Liu</strong>, Chunming Wu, Meng Han</div>
       <div class="pub-venue">USENIX Security 2026</div>
-      <div class="pub-tags"><span class="ptag tag-topic">SDN Security</span><span class="ptag tier-a">CCF A</span></div>
+      <div class="pub-tags"><span class="ptag tier-a">CCF A</span></div>
+      <div class="pub-obsv">
+        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Network Systems</span></span>
+        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Forwarding Tables &middot; Packets & Flows</span></span>
+        <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Packet Injection</span></span>
+        <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Security</span></span>
+      </div>
     </div>
     <div class="pub">
       <div class="pub-title">LTD: Low-Overhead Topology Discovery using Programmable Data Planes</div>
       <div class="pub-authors">Dezhang Kong, Minghao Li, Shi Lin, Zhenhua Xu, Longlong Zhu, Linying Zheng, Xiang Chen, Changting Lin, <strong>Xuan Liu</strong>, Dong Zhang, Chunming Wu, Meng Han</div>
       <div class="pub-venue">IEEE INFOCOM 2026</div>
-      <div class="pub-tags"><span class="ptag tag-topic">Programmable Networks</span><span class="ptag tier-a">CCF A</span></div>
+      <div class="pub-tags"><span class="ptag tier-a">CCF A</span></div>
+      <div class="pub-obsv">
+        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Network Systems</span></span>
+        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Topology & Links</span></span>
+        <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">P4</span></span>
+        <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Performance</span></span>
+      </div>
     </div>
     <div class="pub">
       <div class="pub-title">OmniPlan: An Adaptive Framework for Timely and Near-Optimal Network Planning Optimization</div>
       <div class="pub-authors">Longlong Zhu, Jiashuo Yu, Zedi Chen, Yuhan Wu, Zhifan Jiang, Yuchen Xian, Yimeng Liu, Jiajie Su, Shaopeng Zhou, Xingyuan Li, Hongyan Liu, <strong>Xuan Liu</strong>, Dong Zhang, Chunming Wu, Xiang Chen</div>
       <div class="pub-venue">KDD 2026</div>
-      <div class="pub-tags"><span class="ptag tag-topic">Network Planning</span><span class="ptag tier-a">CCF A</span></div>
+      <div class="pub-tags"><span class="ptag tier-a">CCF A</span></div>
+      <div class="pub-obsv">
+        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Network Systems</span></span>
+        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Topology & Links &middot; Task Execution</span></span>
+        <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Runtime Scheduling</span></span>
+        <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Performance</span></span>
+      </div>
     </div>
     <div style="margin-top:26px">
       <a class="btn btn-primary" style="background:var(--navy);box-shadow:0 6px 18px rgba(10,37,64,.25)" href="publications.html">View all publications →</a>
