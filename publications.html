@@ -239,6 +239,23 @@
   .obsv-v.tec{background:#DCEFE0;color:#15803D}
   .obsv-v.gol{background:#FEF3C7;color:#B45309}
 
+  /* 图例 */
+  .obsv-legend{
+    display:flex;flex-wrap:wrap;align-items:center;gap:7px 14px;
+    margin:24px 0 20px;padding:13px 18px;
+    background:#F8FAFC;border:1px solid var(--border);border-radius:8px;
+    font-size:11.5px;line-height:1.6;
+  }
+  .obsv-legend .lg-k{
+    font-weight:700;color:var(--navy);letter-spacing:.05em;
+    text-transform:uppercase;font-size:10.5px;margin-right:2px;
+  }
+  .obsv-legend .lg-t{color:#94A3B8}
+  .obsv-legend .lg-note{
+    color:#94A3B8;font-style:italic;margin-left:auto;
+  }
+  @media(max-width:640px){ .obsv-legend .lg-note{margin-left:0} }
+
   /* ===== News ===== */
   #news{background:var(--bg-alt)}
   .news-list{display:flex;flex-direction:column;gap:14px}
@@ -391,6 +408,15 @@
   <div class="section-inner">
     <div class="section-kicker">Publications</div>
     <p class="section-lead">Complete publication list (2017–2027). Citation metrics on <a href="https://scholar.google.com/citations?user=N95MHnkAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>.</p>
+
+    <div class="obsv-legend">
+      <span class="lg-k">Observability Profile</span>
+      <span class="obsv-v obj">Object</span><span class="lg-t">observed system</span>
+      <span class="obsv-v pnt">Signal</span><span class="lg-t">observable signal</span>
+      <span class="obsv-v tec">Technique</span><span class="lg-t">instrumentation</span>
+      <span class="obsv-v gol">Objective</span><span class="lg-t">target property</span>
+      <span class="lg-note">Surveys list Object and Technique only.</span>
+    </div>
     <div class="pub-year">2027</div>
     <div class="pub">
       <div class="pub-title"><a href="https://doi.org/10.1016/j.cosrev.2026.101085" target="_blank" rel="noopener">Empowering Network Security with eBPF-Based Networking Programmability: Paradigms, Emerging Techniques, Open Issues, and Research Directions</a></div>
