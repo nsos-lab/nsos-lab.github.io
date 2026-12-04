@@ -239,52 +239,37 @@
   .obsv-v.tec{background:#DCEFE0;color:#15803D}
   .obsv-v.gol{background:#FEF3C7;color:#B45309}
 
-  /* 图例 */
+  /* 图例 · 玻璃磨砂 */
   .obsv-legend{
-    display:flex;flex-wrap:wrap;align-items:center;gap:7px 14px;
-    margin:24px 0 20px;padding:13px 18px;
-    background:#F8FAFC;border:1px solid var(--border);border-radius:8px;
-    font-size:11.5px;line-height:1.6;
+    display:flex;flex-wrap:wrap;align-items:center;gap:9px 13px;
+    margin:24px 0 20px;padding:13px 18px;border-radius:12px;
+    background:
+      radial-gradient(680px 200px at 10% 0%,rgba(34,184,174,.16),transparent 62%),
+      radial-gradient(620px 220px at 90% 100%,rgba(255,94,58,.13),transparent 60%),
+      linear-gradient(120deg,#EAF6F5,#EEF2F9 55%,#FBF0EC);
+    border:1px solid rgba(255,255,255,.9);
+    box-shadow:0 6px 22px rgba(10,37,64,.08),inset 0 1px 0 rgba(255,255,255,.9);
+    backdrop-filter:blur(12px) saturate(140%);
+    -webkit-backdrop-filter:blur(12px) saturate(140%);
   }
   .obsv-legend .lg-k{
-    font-weight:700;color:var(--navy);letter-spacing:.05em;
-    text-transform:uppercase;font-size:11px;margin-right:4px;
+    font-size:11px;font-weight:800;letter-spacing:.11em;
+    text-transform:uppercase;color:var(--navy);margin-right:2px;
   }
-  .obsv-legend .lg-word{
-    font-style:normal;font-weight:800;font-size:13px;
-    letter-spacing:.02em;text-transform:none;
-    background-size:250% auto;
+  .obsv-legend .lg-hl{
+    font-style:normal;
+    background:linear-gradient(92deg,#0E9F96,#0284C7 50%,#BE185D);
     -webkit-background-clip:text;background-clip:text;
     -webkit-text-fill-color:transparent;color:transparent;
-    animation:lgShine 4.5s linear infinite;
   }
-  .lg-word.w0{
-    background-image:linear-gradient(100deg,#0EA5A4,#2DD4BF,#22D3EE,#5EEAD4,#0EA5A4);
-    filter:drop-shadow(0 0 6px rgba(45,212,191,.55));animation-delay:0s;
+  .obsv-legend .lg-chip{
+    font-size:11.5px;font-weight:700;padding:3px 11px;border-radius:999px;
+    background:rgba(255,255,255,.55);border:1.5px solid;
   }
-  .lg-word.w1{
-    background-image:linear-gradient(100deg,#0284C7,#38BDF8,#7DD3FC,#0EA5E9,#0284C7);
-    filter:drop-shadow(0 0 6px rgba(56,189,248,.5));animation-delay:.28s;
-  }
-  .lg-word.w2{
-    background-image:linear-gradient(100deg,#BE185D,#EC4899,#F9A8D4,#DB2777,#BE185D);
-    filter:drop-shadow(0 0 6px rgba(236,72,153,.45));animation-delay:.56s;
-  }
-  .lg-word.w3{
-    background-image:linear-gradient(100deg,#15803D,#22C55E,#86EFAC,#16A34A,#15803D);
-    filter:drop-shadow(0 0 6px rgba(34,197,94,.45));animation-delay:.84s;
-  }
-  .lg-word.w4{
-    background-image:linear-gradient(100deg,#B45309,#F59E0B,#FCD34D,#D97706,#B45309);
-    filter:drop-shadow(0 0 6px rgba(245,158,11,.45));animation-delay:1.12s;
-  }
-  @keyframes lgShine{
-    0%{background-position:0% center}
-    100%{background-position:250% center}
-  }
-  @media (prefers-reduced-motion:reduce){
-    .obsv-legend .lg-word{animation:none;background-position:0% center}
-  }
+  .obsv-legend .lg-chip.obj{color:#0369A1;border-color:rgba(3,105,161,.42)}
+  .obsv-legend .lg-chip.pnt{color:#BE185D;border-color:rgba(190,24,93,.42)}
+  .obsv-legend .lg-chip.tec{color:#15803D;border-color:rgba(21,128,61,.42)}
+  .obsv-legend .lg-chip.gol{color:#B45309;border-color:rgba(180,83,9,.42)}
 
 
   /* ===== News ===== */
@@ -441,11 +426,11 @@
     <p class="section-lead">Complete publication list (2017–2027). Citation metrics on <a href="https://scholar.google.com/citations?user=N95MHnkAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>.</p>
 
     <div class="obsv-legend">
-      <span class="lg-k"><em class="lg-word w0">Observability</em> Profile:</span>
-      <span class="lg-word w1">Object</span>
-      <span class="lg-word w2">Signal</span>
-      <span class="lg-word w3">Technique</span>
-      <span class="lg-word w4">Objective</span>
+      <span class="lg-k"><em class="lg-hl">Observability</em> Profile:</span>
+      <span class="lg-chip obj">Object</span>
+      <span class="lg-chip pnt">Signal</span>
+      <span class="lg-chip tec">Technique</span>
+      <span class="lg-chip gol">Objective</span>
     </div>
     <div class="pub-year">2027</div>
     <div class="pub">
