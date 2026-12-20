@@ -195,7 +195,18 @@
   .member-links a:hover{color:var(--accent)}
 
   /* ===== Publications ===== */
-  .pub-year{
+  .pub-filter{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:26px 0 6px;padding:14px 16px;background:var(--bg-alt,#fff);border:1px solid var(--border);border-radius:10px}
+.pub-filter input[type=search]{flex:1 1 240px;min-width:180px;padding:9px 12px;font-size:14px;font-family:inherit;color:var(--text);background:#fff;border:1px solid var(--border);border-radius:7px;outline:none}
+.pub-filter input[type=search]:focus{border-color:#4ECDC4;box-shadow:0 0 0 3px rgba(78,205,196,.14)}
+.pub-filter select{padding:9px 10px;font-size:13.5px;font-family:inherit;color:var(--text);background:#fff;border:1px solid var(--border);border-radius:7px;cursor:pointer}
+.pub-filter button{padding:9px 14px;font-size:13px;font-family:inherit;color:var(--text-soft);background:#F1F5F9;border:1px solid var(--border);border-radius:7px;cursor:pointer;transition:background .18s,color .18s}
+.pub-filter button:hover{background:#E4E9F0;color:var(--navy)}
+#pub-n{font-size:13px;color:var(--text-soft);margin-left:auto;white-space:nowrap}
+.pub.is-hidden,.pub-year.is-hidden{display:none}
+.pub-empty{display:none;padding:32px 8px;text-align:center;color:var(--text-soft);font-size:14.5px}
+.pub-empty.on{display:block}
+@media(max-width:640px){.pub-filter{padding:12px}.pub-filter input[type=search]{flex:1 1 100%}#pub-n{margin-left:0;width:100%}}
+.pub-year{
     font-size:13px;font-weight:700;color:var(--accent);
     letter-spacing:.08em;margin-bottom:12px;margin-top:28px;
   }
@@ -386,17 +397,20 @@
     .footer-links{align-items:center}
     .footer-bottom{flex-direction:column;gap:8px;text-align:center}
   }
+.skip-link{position:absolute;left:-9999px;top:0;z-index:9999;background:#0A2540;color:#fff;padding:10px 16px;border-radius:0 0 8px 0;font-size:14px;font-weight:600;text-decoration:none}
+.skip-link:focus{left:0}
 </style>
 <link rel="stylesheet" href="assets/viz-enhance.css?v=1" />
 
 </head>
 <body>
+<a class="skip-link" href="#publications">Skip to content</a>
 
 <!-- ========== NAV ========== -->
 <nav class="nav">
   <div class="nav-inner">
     <a href="#" class="logo">
-      <img class="logo-mark" src="assets/nsos-lab-logo-horizontal.svg" alt="NSOS Lab" />
+      <img class="logo-mark" src="assets/nsos-lab-logo-hd.png" alt="NSOS Lab" />
     </a>
     <div class="nav-links">
       <a href="index.html">← Home</a>
@@ -431,6 +445,13 @@
       <span class="lg-chip pnt">Signal</span>
       <span class="lg-chip tec">Technique</span>
       <span class="lg-chip gol">Objective</span>
+    </div>
+    <div class="pub-filter">
+      <input id="pub-q" type="search" placeholder="Search title, author, or venue…" aria-label="Search publications" autocomplete="off" />
+      <select id="pub-y" aria-label="Filter by year"><option value="">All years</option></select>
+      <select id="pub-t" aria-label="Filter by type"><option value="">All types</option></select>
+      <button id="pub-reset" type="button" aria-label="Reset filters">Reset</button>
+      <span id="pub-n" aria-live="polite"></span>
     </div>
     <div class="pub-year">2027</div>
     <div class="pub">
@@ -1284,6 +1305,7 @@
       </div>
     </div>
   </div>
+  <div class="pub-empty" id="pub-empty">No publications match these filters.</div>
 </section>
 
 <!-- ========== FOOTER ========== -->
@@ -1302,8 +1324,8 @@
       </div>
       <div></div>
       <div class="footer-links">
-        <a href="http://liuxuan.website" target="_blank">🔗 PI Website</a>
-        <a href="https://github.com/nsos-lab" target="_blank">🐙 GitHub</a>
+        <a href="https://liuxuan.website" target="_blank" rel="noopener">🔗 PI Website</a>
+        <a href="https://github.com/nsos-lab" target="_blank" rel="noopener">🐙 GitHub</a>
         <a href="https://scholar.google.com/citations?user=N95MHnkAAAAJ&hl=en" target="_blank" rel="noopener">📚 Google Scholar</a>
       </div>
     </div>
@@ -1412,6 +1434,74 @@
   }
   window.addEventListener('resize',resize);
   resize();init();draw();
+})();
+</script>
+<script>
+(function(){
+  var pubs = Array.prototype.slice.call(document.querySelectorAll('.pub'));
+  if(!pubs.length) return;
+  var years = document.querySelectorAll('.pub-year');
+  var curYear = '';
+  var order = [];
+  Array.prototype.forEach.call(document.querySelectorAll('.pub-year, .pub'), function(el){
+    if(el.classList.contains('pub-year')){ curYear = el.textContent.trim(); order.push({year:el, isYear:true, y:curYear}); }
+    else { el.dataset.year = curYear; order.push({el:el, isYear:false, y:curYear}); }
+  });
+
+  var q = document.getElementById('pub-q'),
+      ySel = document.getElementById('pub-y'),
+      tSel = document.getElementById('pub-t'),
+      btn = document.getElementById('pub-reset'),
+      nEl = document.getElementById('pub-n'),
+      empty = document.getElementById('pub-empty');
+
+  // 年份选项
+  var ys = [];
+  Array.prototype.forEach.call(years, function(y){ var v=y.textContent.trim(); if(ys.indexOf(v)<0) ys.push(v); });
+  ys.forEach(function(v){ var o=document.createElement('option'); o.value=v; o.textContent=v; ySel.appendChild(o); });
+
+  // 类型选项
+  var ts = [];
+  pubs.forEach(function(p){
+    Array.prototype.forEach.call(p.querySelectorAll('.ptag'), function(t){
+      var v = t.textContent.trim();
+      if(v && v.toLowerCase() !== 'pdf' && ts.indexOf(v)<0) ts.push(v);
+    });
+  });
+  ts.sort();
+  ts.forEach(function(v){ var o=document.createElement('option'); o.value=v; o.textContent=v; tSel.appendChild(o); });
+
+  function apply(){
+    var term = q.value.trim().toLowerCase(),
+        yr = ySel.value,
+        tp = tSel.value,
+        shown = 0,
+        visByYear = {};
+    pubs.forEach(function(p){
+      var ok = true;
+      if(yr && p.dataset.year !== yr) ok = false;
+      if(ok && tp){
+        var tags = Array.prototype.map.call(p.querySelectorAll('.ptag'), function(t){return t.textContent.trim();});
+        if(tags.indexOf(tp) < 0) ok = false;
+      }
+      if(ok && term && p.textContent.toLowerCase().indexOf(term) < 0) ok = false;
+      p.classList.toggle('is-hidden', !ok);
+      if(ok){ shown++; visByYear[p.dataset.year] = (visByYear[p.dataset.year]||0)+1; }
+    });
+    Array.prototype.forEach.call(years, function(y){
+      var v = y.textContent.trim();
+      y.classList.toggle('is-hidden', !visByYear[v]);
+    });
+    nEl.textContent = shown + ' of ' + pubs.length + ' shown';
+    if(empty) empty.classList.toggle('on', shown === 0);
+  }
+
+  var timer;
+  q.addEventListener('input', function(){ clearTimeout(timer); timer = setTimeout(apply, 120); });
+  ySel.addEventListener('change', apply);
+  tSel.addEventListener('change', apply);
+  btn.addEventListener('click', function(){ q.value=''; ySel.value=''; tSel.value=''; apply(); q.focus(); });
+  apply();
 })();
 </script>
 </body>

@@ -391,17 +391,20 @@
     .footer-links{align-items:center}
     .footer-bottom{flex-direction:column;gap:8px;text-align:center}
   }
+.skip-link{position:absolute;left:-9999px;top:0;z-index:9999;background:#0A2540;color:#fff;padding:10px 16px;border-radius:0 0 8px 0;font-size:14px;font-weight:600;text-decoration:none}
+.skip-link:focus{left:0}
 </style>
 <link rel="stylesheet" href="assets/viz-enhance.css?v=1" />
 
 </head>
 <body>
+<a class="skip-link" href="#team">Skip to content</a>
 
 <!-- ========== NAV ========== -->
 <nav class="nav">
   <div class="nav-inner">
     <a href="#" class="logo">
-      <img class="logo-mark" src="assets/nsos-lab-logo-horizontal.svg" alt="NSOS Lab" />
+      <img class="logo-mark" src="assets/nsos-lab-logo-hd.png" alt="NSOS Lab" />
     </a>
     <div class="nav-links">
       <a href="research.html">Research</a>
@@ -436,20 +439,21 @@
       <div class="team-group-title">Principal Investigator</div>
       <div class="team-grid">
         <div class="member pi-featured">
-          <img class="avatar" src="assets/team/xuan-liu.jpg?v=2" alt="Xuan Liu" />
+          <img class="avatar" src="assets/team/xuan-liu.jpg?v=3" alt="Xuan Liu" loading="lazy" />
           <div class="member-info">
             <div class="member-name">Xuan Liu <span class="pi-badge">Senior Member, IEEE/CCF</span></div>
             <div class="member-role">Lecturer · Graduate Advisor · Ph.D. (Southeast University)</div>
             <div class="pi-affil">College of Information and Artificial Intelligence (College of Industrial Software),<br/>Yangzhou University, China</div>
             <div class="member-interest">Observability · Security</div>
             <div class="member-links">
-              <a href="http://liuxuan.website" target="_blank">Website</a>
+              <a href="https://liuxuan.website" target="_blank" rel="noopener">Website</a>
               <a href="https://scholar.google.com/citations?user=N95MHnkAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
               <a href="https://github.com/yusuf1126" target="_blank" rel="noopener">GitHub</a>
+              <a href="assets/Xuan_Liu_CV.pdf" target="_blank" rel="noopener">CV</a>
             </div>
           </div>
           <div class="pi-highlights">
-            <a class="pi-hl pi-hl-link" href="publications.html"><b>67+</b><span>Publications →</span></a>
+            <a class="pi-hl pi-hl-link" href="publications.html"><b>70+</b><span>Publications →</span></a>
             <div class="pi-hl pi-hl-link" onclick="openStatModal('modal-pc')"><b>50+</b><span>PC Memberships +</span></div>
             <div class="pi-hl pi-hl-link" onclick="openStatModal('modal-eb')"><b>9</b><span>Editorial Boards +</span></div>
           </div>
@@ -461,19 +465,19 @@
       <div class="team-group-title">Collaborators</div>
       <div class="team-grid">
         <div class="member">
-          <img class="avatar" src="assets/team/xiang-chen.jpg?v=1" alt="Xiang Chen" />
+          <img class="avatar" src="assets/team/xiang-chen.jpg?v=3" alt="Xiang Chen" loading="lazy" />
           <div class="member-info">
             <div class="member-name">Xiang Chen</div>
             <div class="member-role">Zhejiang University, China</div>
             <div class="member-interest">Network Measurement · Network Security · LLMs</div>
             <div class="member-links">
-              <a href="https://person.zju.edu.cn/en/0026821" target="_blank">Website</a>
+              <a href="https://person.zju.edu.cn/en/0026821" target="_blank" rel="noopener">Website</a>
               <a href="https://scholar.google.com/citations?user=ZMdsjDUAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
             </div>
           </div>
         </div>
         <div class="member">
-          <img class="avatar" src="assets/team/dezhang-kong.jpg?v=1" alt="Dezhang Kong" />
+          <img class="avatar" src="assets/team/dezhang-kong.jpg?v=3" alt="Dezhang Kong" loading="lazy" />
           <div class="member-info">
             <div class="member-name">Dezhang Kong</div>
             <div class="member-role">Zhejiang University, China</div>
@@ -484,7 +488,7 @@
           </div>
         </div>
         <div class="member">
-          <img class="avatar" src="assets/team/xiaodong-zang.jpg?v=1" alt="Xiaodong Zang" />
+          <img class="avatar" src="assets/team/xiaodong-zang.jpg?v=3" alt="Xiaodong Zang" loading="lazy" />
           <div class="member-info">
             <div class="member-name">Xiaodong Zang</div>
             <div class="member-role">Qufu Normal University, China</div>
@@ -574,8 +578,8 @@
       </div>
       <div></div>
       <div class="footer-links">
-        <a href="http://liuxuan.website" target="_blank">🔗 PI Website</a>
-        <a href="https://github.com/nsos-lab" target="_blank">🐙 GitHub</a>
+        <a href="https://liuxuan.website" target="_blank" rel="noopener">🔗 PI Website</a>
+        <a href="https://github.com/nsos-lab" target="_blank" rel="noopener">🐙 GitHub</a>
         <a href="https://scholar.google.com/citations?user=N95MHnkAAAAJ&hl=en" target="_blank" rel="noopener">📚 Google Scholar</a>
       </div>
     </div>

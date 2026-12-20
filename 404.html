@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Page Not Found · NSOS Lab</title>
+<meta name="robots" content="noindex" />
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+<link rel="icon" href="/assets/favicon-32.png" sizes="32x32" />
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+<style>
+  :root{--navy:#0A2540;--navy-2:#133157;--accent:#FF5E3A;--teal:#4ECDC4;--text:#1A2332;--text-soft:#4A5872;--border:#E4E9F0}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--text);background:#fff;min-height:100vh;display:flex;flex-direction:column}
+  a{text-decoration:none;color:inherit}
+  .nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid var(--border)}
+  .nav-inner{max-width:1120px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+  .logo-mark{height:40px;width:auto;display:block}
+  .nav-links{display:flex;gap:26px;font-size:14px;font-weight:500}
+  .nav-links a{color:var(--text-soft);transition:color .2s}
+  .nav-links a:hover{color:var(--accent)}
+  main{flex:1;display:flex;align-items:center;justify-content:center;padding:80px 24px}
+  .wrap{max-width:620px;text-align:center}
+  .code{font-size:104px;font-weight:800;letter-spacing:-.04em;line-height:1;background:linear-gradient(120deg,var(--navy) 20%,var(--teal) 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:10px}
+  h1{font-size:24px;color:var(--navy);margin-bottom:14px;letter-spacing:-.01em}
+  p{font-size:15px;line-height:1.75;color:var(--text-soft);margin-bottom:30px}
+  .cta{display:inline-flex;gap:12px;flex-wrap:wrap;justify-content:center}
+  .btn{display:inline-block;padding:11px 22px;border-radius:8px;font-size:14px;font-weight:600;transition:transform .18s,box-shadow .18s}
+  .btn-primary{background:var(--navy);color:#fff}
+  .btn-primary:hover{transform:translateY(-1px);box-shadow:0 8px 20px rgba(10,37,64,.22)}
+  .btn-ghost{background:#fff;color:var(--navy);border:1px solid var(--border)}
+  .btn-ghost:hover{border-color:var(--navy)}
+  footer{padding:24px;text-align:center;font-size:12.5px;color:#94A3B8;border-top:1px solid var(--border)}
+  @media(max-width:640px){.code{font-size:76px}.nav-links{display:none}}
+</style>
+</head>
+<body>
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="/" class="logo"><img class="logo-mark" src="/assets/nsos-lab-logo-hd.png" alt="NSOS Lab" /></a>
+    <div class="nav-links">
+      <a href="/research.html">Research</a>
+      <a href="/team.html">Team</a>
+      <a href="/publications.html">Publications</a>
+      <a href="/daily.html">Daily</a>
+    </div>
+  </div>
+</nav>
+<main>
+  <div class="wrap">
+    <div class="code">404</div>
+    <h1>This page doesn't exist</h1>
+    <p>The link may be outdated, or the page may have moved. Everything else on the site is still where you left it.</p>
+    <div class="cta">
+      <a href="/" class="btn btn-primary">Back to Home</a>
+      <a href="/publications.html" class="btn btn-ghost">Browse Publications</a>
+    </div>
+  </div>
+</main>
+<footer>&copy; 2026 NSOS Lab · Networked Systems Observability &amp; Security Lab, Yangzhou University</footer>
+</body>
+</html>

@@ -22,7 +22,7 @@
 <meta name="twitter:title" content="NSOS Lab — Networked Systems Observability &amp; Security, Yangzhou University" />
 <meta name="twitter:description" content="NSOS Lab at Yangzhou University: network security, eBPF-based system observability, and agent security research. Led by Xuan Liu." />
 <meta name="twitter:image" content="https://nsos-lab.github.io/assets/og-card.png" />
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ResearchOrganization", "name": "Networked Systems Observability & Security Lab", "alternateName": "NSOS Lab", "url": "https://nsos-lab.github.io/", "logo": "https://nsos-lab.github.io/assets/nsos-lab-logo.jpg", "description": "NSOS Lab at Yangzhou University: network security, eBPF-based system observability, and agent security research. Led by Xuan Liu.", "parentOrganization": {"@type": "CollegeOrUniversity", "name": "Yangzhou University", "sameAs": "https://www.yzu.edu.cn/"}, "address": {"@type": "PostalAddress", "streetAddress": "Room 2503, Boxue Building, No.196 Huayang West Road", "addressLocality": "Yangzhou", "addressRegion": "Jiangsu", "postalCode": "225127", "addressCountry": "CN"}, "sameAs": ["http://liuxuan.website", "https://github.com/nsos-lab"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ResearchOrganization", "name": "Networked Systems Observability & Security Lab", "alternateName": "NSOS Lab", "url": "https://nsos-lab.github.io/", "logo": "https://nsos-lab.github.io/assets/nsos-lab-logo.jpg", "description": "NSOS Lab at Yangzhou University: network security, eBPF-based system observability, and agent security research. Led by Xuan Liu.", "parentOrganization": {"@type": "CollegeOrUniversity", "name": "Yangzhou University", "sameAs": "https://www.yzu.edu.cn/"}, "address": {"@type": "PostalAddress", "streetAddress": "Room 2503, Boxue Building, No.196 Huayang West Road", "addressLocality": "Yangzhou", "addressRegion": "Jiangsu", "postalCode": "225127", "addressCountry": "CN"}, "sameAs": ["https://liuxuan.website", "https://github.com/nsos-lab"]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "NSOS Lab", "alternateName": "Networked Systems Observability & Security Lab", "url": "https://nsos-lab.github.io/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "NSOS Lab — Networked Systems Observability & Security, Yangzhou University", "url": "https://nsos-lab.github.io/", "description": "NSOS Lab at Yangzhou University: network security, eBPF-based system observability, and agent security research. Led by Xuan Liu.", "isPartOf": {"@type": "WebSite", "name": "NSOS Lab", "url": "https://nsos-lab.github.io/"}}</script>
 <style>
@@ -498,7 +498,10 @@
     border:1px solid rgba(78,205,196,.15);
     box-shadow:0 0 30px rgba(78,205,196,.06),inset 0 0 30px rgba(0,0,0,.3);
   }
-  .footer-map-frame iframe{display:block;width:100%;height:220px;border:none}
+  .footer-map-card{display:flex;gap:14px;align-items:flex-start;padding:22px 24px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:12px}
+.fm-pin{font-size:22px;line-height:1}
+.fm-title{font-size:14px;font-weight:700;color:#E2E8F0;margin-bottom:6px;letter-spacing:.02em}
+.fm-addr{font-size:12.5px;color:#94A3B8;line-height:1.7}
   .footer-map-meta{
     margin-top:10px;font-size:12px;color:#475569;
     display:flex;align-items:center;gap:8px;
@@ -634,15 +637,18 @@
     *,*::before,*::after{animation:none!important;transition:none!important}
     .reveal{opacity:1;transform:none}
   }
+.skip-link{position:absolute;left:-9999px;top:0;z-index:9999;background:#0A2540;color:#fff;padding:10px 16px;border-radius:0 0 8px 0;font-size:14px;font-weight:600;text-decoration:none}
+.skip-link:focus{left:0}
 </style>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 
 <!-- ========== NAV ========== -->
 <nav class="nav">
   <div class="nav-inner">
     <a href="#" class="logo">
-      <img class="logo-mark" src="assets/nsos-lab-logo-horizontal.svg" alt="NSOS Lab" />
+      <img class="logo-mark" src="assets/nsos-lab-logo-hd.png" alt="NSOS Lab" />
     </a>
     <div class="nav-links">
       <a href="research.html">Research</a>
@@ -656,7 +662,7 @@
 </nav>
 
 <!-- ========== HERO ========== -->
-<header class="hero">
+<header class="hero" id="main">
   <div class="orb orb-1"></div>
   <div class="orb orb-2"></div>
   <div class="hero-wrap">
@@ -681,6 +687,7 @@
     </div>
     <div class="hero-cta">
       <a href="#research" class="btn btn-primary">Explore Our Research →</a>
+      <a href="assets/Xuan_Liu_CV.pdf" class="btn btn-ghost" target="_blank" rel="noopener">Download CV</a>
       <a href="#join" class="btn btn-ghost">Join the Lab</a>
     </div>
    </div>
@@ -753,14 +760,14 @@
       <div class="pi-layout">
         <div class="pi-left">
           <div class="member">
-            <img class="avatar" src="assets/team/xuan-liu.jpg?v=3" alt="Xuan Liu" />
+            <img class="avatar" src="assets/team/xuan-liu.jpg?v=3" alt="Xuan Liu" loading="lazy" />
             <div class="member-info">
               <div class="member-name">Xuan Liu</div>
               <div class="member-role">Lecturer · Graduate Advisor</div>
               <div class="member-role">Ph.D., Yangzhou University</div>
               <div class="member-interest">Observability · Security</div>
               <div class="member-links">
-                <a href="http://liuxuan.website" target="_blank" rel="noopener">Website</a>
+                <a href="https://liuxuan.website" target="_blank" rel="noopener">Website</a>
                 <a href="https://scholar.google.com/citations?user=N95MHnkAAAAJ&hl=en" target="_blank" rel="noopener">Scholar</a>
                 <a href="https://github.com/yusuf1126" target="_blank" rel="noopener">GitHub</a>
               </div>
@@ -770,7 +777,7 @@
         <div class="pi-right">
           <a class="stat-card" href="publications.html">
             <div class="stat-icon">📚</div>
-            <div class="stat-number">67+</div>
+            <div class="stat-number">70+</div>
             <div class="stat-label">Publications</div>
             <div class="stat-sub">SIGCOMM, INFOCOM, NSDI, USENIX Sec, KDD, &amp; more</div>
             <span class="stat-hint">View →</span>
@@ -811,7 +818,7 @@
 <section id="publications">
   <div class="section-inner">
     <div class="section-kicker">Publications</div>
-    <p class="section-lead">Selected recent publications. <a href="publications.html">See the full list (67+)</a>.</p>
+    <p class="section-lead">Selected recent publications. <a href="publications.html">See the full list (70+)</a>.</p>
     <div class="obsv-legend">
       <span class="lg-k"><em class="lg-hl">Observability</em> Profile:</span>
       <span class="lg-chip obj">Object</span>
@@ -893,6 +900,10 @@
     <h2 class="section-title">Recent updates</h2>
 
     <div class="news-list">
+      <div class="news-item">
+        <div class="news-date">2026-12</div>
+        <div class="news-body"><span class="news-tag">SITE</span>Website refreshed: research themes restructured around <strong>P4 programmability</strong>, <strong>eBPF observability</strong>, and <strong>agent security</strong>; publication list and CV brought up to date.</div>
+      </div>
       <div class="news-item pinned">
         <div class="news-date">2026-11</div>
         <div class="news-body"><span class="news-tag cfp">CFP</span><a href="https://www.computer.org/digital-library/journals/tq/cfp-observability-dependable-secure-agent" target="_blank" rel="noopener"><strong>IEEE TDSC Special Issue on Observability for Dependable and Secure Agent Systems</strong></a> <span class="news-deadline">(Submission deadline: 30 September 2027)</span></div>
@@ -952,24 +963,8 @@
 <section id="stats" style="padding:40px 24px;background:linear-gradient(180deg,#0A2540 0%,#0D1B2A 100%);border-top:1px solid rgba(255,255,255,.06)">
   <div style="max-width:820px;margin:0 auto;text-align:center">
     <div style="font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#64748B;margin-bottom:20px;font-weight:600">Site Statistics</div>
-    <div style="display:flex;justify-content:center;align-items:center;gap:48px;flex-wrap:wrap;margin-bottom:28px">
-      <div style="display:flex;flex-direction:column;align-items:center;gap:8px">
-        <img src="https://hits.sh/nsos-lab.github.io.svg?label=visits&color=4ECDC4&labelColor=1A6B5A" alt="Total Visits" style="height:28px"/>
-        <div style="font-size:13px;color:#94A3B8;letter-spacing:.04em">Total Page Views</div>
-      </div>
-    </div>
-    <div style="border-top:1px solid rgba(255,255,255,.06);padding-top:20px">
-      <div style="font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#64748B;margin-bottom:14px;font-weight:600">🌍 Visitor Geography</div>
-      <div id="visitor-geo" style="display:flex;justify-content:center;align-items:center;gap:24px;flex-wrap:wrap;font-size:14px;color:#94A3B8">
-        <span style="display:inline-flex;align-items:center;gap:6px">
-          <span id="geo-flag" style="font-size:20px"></span>
-          <span id="geo-location">Detecting your location…</span>
-        </span>
-      </div>
-      <div style="margin-top:16px">
-        <a href="https://nsos-lab.goatcounter.com/" target="_blank" rel="noopener" style="font-size:12px;color:#64B5F6;text-decoration:none;letter-spacing:.04em;border-bottom:1px dashed rgba(100,181,246,.4);padding-bottom:2px;transition:all .2s">View full analytics →</a>
-      </div>
-    </div>
+    <p style="font-size:13px;color:#94A3B8;margin-bottom:18px;line-height:1.7">Traffic is measured privately with GoatCounter. No cookies, no third-party tracking scripts.</p>
+    <a href="https://nsos-lab.goatcounter.com/" target="_blank" rel="noopener" style="font-size:13px;color:#64B5F6;text-decoration:none;letter-spacing:.04em;border-bottom:1px dashed rgba(100,181,246,.5);padding-bottom:2px">View visitor statistics →</a>
   </div>
 </section>
 
@@ -989,15 +984,21 @@
       </div>
       <div></div>
       <div class="footer-links">
-        <a href="http://liuxuan.website" target="_blank">🔗 PI Website</a>
-        <a href="https://github.com/nsos-lab" target="_blank">🐙 GitHub</a>
+        <a href="https://liuxuan.website" target="_blank" rel="noopener">🔗 PI Website</a>
+        <a href="https://github.com/nsos-lab" target="_blank" rel="noopener">🐙 GitHub</a>
         <a href="https://scholar.google.com/citations?user=N95MHnkAAAAJ&hl=en" target="_blank" rel="noopener">📚 Google Scholar</a>
       </div>
     </div>
     <div class="footer-divider"><hr/></div>
     <div class="footer-map">
       <div class="footer-map-frame">
-        <iframe title="NSOS Lab location" src="https://www.openstreetmap.org/export/embed.html?bbox=119.3830%2C32.3389%2C119.3990%2C32.3469&layer=mapnik&marker=32.3429%2C119.3910" loading="lazy"></iframe>
+        <div class="footer-map-card">
+          <div class="fm-pin">📍</div>
+          <div>
+            <div class="fm-title">NSOS Lab</div>
+            <div class="fm-addr">College of Information and Artificial Intelligence<br/>Yangzhou University, Yangzhou, Jiangsu, China</div>
+          </div>
+        </div>
       </div>
       <div class="footer-map-meta">
         <span>📍 Map data &copy;</span>
@@ -1306,6 +1307,17 @@
     requestAnimationFrame(frame);
   }
 
+  var _globeRunning=false;
+  var _globeFrame=frame;
+  frame=function(){
+    if(document.hidden){_globeRunning=false;return;}
+    _globeRunning=true;
+    _globeFrame();
+  };
+  document.addEventListener('visibilitychange',function(){
+    if(!document.hidden&&!_globeRunning)requestAnimationFrame(frame);
+  });
+
   window.addEventListener('resize',resize);resize();
   requestAnimationFrame(frame);
 })();
@@ -1376,6 +1388,15 @@
     ctx.fillStyle=sg;ctx.fillRect(0,sy-30,W,60);
     requestAnimationFrame(draw);
   }
+  var _netRunning=false,_netFrame=draw;
+  draw=function(){
+    if(document.hidden){_netRunning=false;return;}
+    _netRunning=true;
+    _netFrame();
+  };
+  document.addEventListener('visibilitychange',function(){
+    if(!document.hidden&&!_netRunning)requestAnimationFrame(draw);
+  });
   window.addEventListener('resize',resize);
   resize();init();draw();
 })();

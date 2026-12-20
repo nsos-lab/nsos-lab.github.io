@@ -356,17 +356,20 @@
   .chip{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.06em;color:var(--accent);
         background:rgba(255,94,58,.08);border-radius:999px;padding:2px 10px;width:fit-content}
   .cap{font-size:13px;color:var(--text-soft)}
+.skip-link{position:absolute;left:-9999px;top:0;z-index:9999;background:#0A2540;color:#fff;padding:10px 16px;border-radius:0 0 8px 0;font-size:14px;font-weight:600;text-decoration:none}
+.skip-link:focus{left:0}
 </style>
 <link rel="stylesheet" href="assets/viz-enhance.css?v=1" />
 
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 
 <!-- ========== NAV ========== -->
 <nav class="nav">
   <div class="nav-inner">
     <a href="#" class="logo">
-      <img class="logo-mark" src="assets/nsos-lab-logo-horizontal.svg" alt="NSOS Lab" />
+      <img class="logo-mark" src="assets/nsos-lab-logo-hd.png" alt="NSOS Lab" />
     </a>
     <div class="nav-links">
       <a href="research.html">Research</a>
@@ -390,31 +393,31 @@
 </header>
 
 <!-- ========== LIFE GALLERY ========== -->
-<section style="padding:56px 24px 72px">
+<section style="padding:56px 24px 72px" id="main">
   <div style="max-width:1100px;margin:0 auto">
     <div class="masonry">
       <figure class="card">
-        <img src="assets/life/group-photo.jpg" alt="Group photo in front of the college building" loading="lazy" />
+        <img src="assets/life/group-photo.jpg?v=2" alt="Group photo in front of the college building" loading="lazy" />
         <figcaption><span class="chip">📸 Team</span><span class="cap">Group Shot</span></figcaption>
       </figure>
       <figure class="card">
-        <img src="assets/life/c4-flamesec.jpg" alt="FlameSec team at C4 competition" loading="lazy" />
+        <img src="assets/life/c4-flamesec.jpg?v=2" alt="FlameSec team at C4 competition" loading="lazy" />
         <figcaption><span class="chip">🏆 Competition</span><span class="cap">C4 Network Technology Challenge</span></figcaption>
       </figure>
       <figure class="card">
-        <img src="assets/life/defense.jpg" alt="PhD thesis defense" loading="lazy" />
+        <img src="assets/life/defense.jpg?v=2" alt="PhD thesis defense" loading="lazy" />
         <figcaption><span class="chip">🤝 Academic Salon</span><span class="cap">Sketch-based network measurement</span></figcaption>
       </figure>
       <figure class="card">
-        <img src="assets/life/lab-work.jpg" alt="Daily work in the lab" loading="lazy" />
+        <img src="assets/life/lab-work.jpg?v=2" alt="Daily work in the lab" loading="lazy" />
         <figcaption><span class="chip">💻 Technical Practice</span><span class="cap">Hands-on Attack-Defense &amp; CTF</span></figcaption>
       </figure>
       <figure class="card">
-        <img src="assets/life/talk.jpg" alt="Research talk" loading="lazy" />
+        <img src="assets/life/talk.jpg?v=2" alt="Research talk" loading="lazy" />
         <figcaption><span class="chip">🎤 Seminar</span><span class="cap">Seminar on research progress</span></figcaption>
       </figure>
       <figure class="card">
-        <img src="assets/life/dinner.jpg" alt="Lab dinner" loading="lazy" />
+        <img src="assets/life/dinner.jpg?v=2" alt="Lab dinner" loading="lazy" />
         <figcaption><span class="chip">🍜 Dinner</span><span class="cap">Lab dinner at a Yangzhou restaurant</span></figcaption>
       </figure>
     </div>
@@ -437,8 +440,8 @@
       </div>
       <div></div>
       <div class="footer-links">
-        <a href="http://liuxuan.website" target="_blank">🔗 PI Website</a>
-        <a href="https://github.com/nsos-lab" target="_blank">🐙 GitHub</a>
+        <a href="https://liuxuan.website" target="_blank" rel="noopener">🔗 PI Website</a>
+        <a href="https://github.com/nsos-lab" target="_blank" rel="noopener">🐙 GitHub</a>
         <a href="https://scholar.google.com/citations?user=N95MHnkAAAAJ&hl=en" target="_blank" rel="noopener">📚 Google Scholar</a>
       </div>
     </div>
