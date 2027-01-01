@@ -266,6 +266,10 @@
     backdrop-filter:blur(12px) saturate(140%);
     -webkit-backdrop-filter:blur(12px) saturate(140%);
   }
+  .obsv-legend .lg-note{
+    font-size:11px;font-weight:500;color:#5A6B7B;margin-left:auto;
+    letter-spacing:0;text-transform:none;
+  }
   .obsv-legend .lg-k{
     font-size:11px;font-weight:800;letter-spacing:.11em;
     text-transform:uppercase;color:var(--navy);margin-right:2px;
@@ -451,6 +455,7 @@
       <span class="lg-chip ent">Entity</span>
       <span class="lg-chip met">Metric</span>
       <span class="lg-chip gol">Objective</span>
+      <span class="lg-note">Surveys are tagged only for the dimensions they actually cover.</span>
     </div>
     <div class="pub-filter">
       <input id="pub-q" type="search" placeholder="Search title, author, or venue…" aria-label="Search publications" autocomplete="off" />
@@ -1122,7 +1127,6 @@
       <div class="pub-tags"><span class="ptag tier-sci">SCI</span></div>
       <div class="pub-obsv">
         <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">5G Networks</span></span>
-        <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">5G Communications</span></span>
         <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Network Slices &middot; Packets &amp; Flows</span></span>
         <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Throughput &middot; Latency</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Performance</span></span>
@@ -1201,7 +1205,6 @@
       <div class="pub-tags"><span class="ptag tier-sci">SCI</span></div>
       <div class="pub-obsv">
         <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">Satellite Networks</span></span>
-        <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Satellite-Terrestrial Integration</span></span>
         <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Communication Links</span></span>
         <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Link Availability &middot; Throughput</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Dependability</span></span>
@@ -1293,7 +1296,6 @@
       <div class="pub-tags"><span class="ptag tier-ed">Editorial</span></div>
       <div class="pub-obsv">
         <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">Multimedia Systems</span></span>
-        <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Cryptography</span></span>
         <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Multimedia Content</span></span>
         <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Robustness &middot; Perceptual Quality</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Security</span></span>
@@ -1306,7 +1308,7 @@
       <div class="pub-tags"><span class="ptag tier-sci">SCI</span></div>
       <div class="pub-obsv">
         <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">UAV Systems</span></span>
-        <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Cryptography</span></span>
+        <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Cryptography &middot; Authentication</span></span>
         <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Communication Links</span></span>
         <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Attack Surface &middot; Defense Coverage</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Security</span></span>
@@ -1361,7 +1363,6 @@
       <div class="pub-tags"><span class="ptag tier-c">CCF C</span></div>
       <div class="pub-obsv">
         <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">ICN</span></span>
-        <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Graph Analysis</span></span>
         <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Topology &amp; Links &middot; Content Objects</span></span>
         <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Routing Overhead &middot; Delivery Ratio</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Performance</span></span>
