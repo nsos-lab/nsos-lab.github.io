@@ -264,31 +264,6 @@
   }
 .skip-link{position:absolute;left:-9999px;top:0;z-index:9999;background:#0A2540;color:#fff;padding:10px 16px;border-radius:0 0 8px 0;font-size:14px;font-weight:600;text-decoration:none}
 .skip-link:focus{left:0}
-  /* Observability Model */
-  .obsv-dims{margin:26px 0 0;padding:0;list-style:none;display:grid;gap:12px;counter-reset:d}
-  .obsv-dims li{
-    position:relative;padding:16px 20px 16px 58px;background:#fff;
-    border:1px solid var(--border);border-radius:14px;
-    font-size:14.5px;line-height:1.68;color:var(--text-soft);
-    box-shadow:0 1px 3px rgba(10,37,64,.04);
-  }
-  .obsv-dims li::before{
-    counter-increment:d;content:counter(d);
-    position:absolute;left:20px;top:15px;width:24px;height:24px;border-radius:50%;
-    background:linear-gradient(135deg,#0E9F96,#0284C7);color:#fff;
-    font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;
-    font-variant-numeric:tabular-nums;
-  }
-  .obsv-dims li b{color:var(--navy);font-weight:700}
-  .obsv-dims li code{
-    font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;
-    background:#F1F5F9;padding:1px 6px;border-radius:4px;color:var(--navy-2);
-  }
-  .obsv-note{
-    margin-top:20px;padding:16px 20px;border-left:3px solid var(--accent);
-    background:linear-gradient(120deg,#F4FBFA,#F7FAFD);border-radius:0 12px 12px 0;
-    font-size:13.5px;line-height:1.7;color:var(--text-soft);
-  }
 </style>
 <link rel="stylesheet" href="assets/viz-enhance.css?v=1" />
 
@@ -418,26 +393,6 @@
   </div>
 </section>
 
-<!-- ========== OBSERVABILITY MODEL ========== -->
-<section id="obsv-model" style="background:var(--bg-alt);padding-top:56px">
-  <div class="section-inner">
-    <div class="section-kicker">Observability Model</div>
-    <h2 class="section-title">How we position a piece of observability work</h2>
-    <p class="section-lead">Every publication in our list is tagged along five dimensions. They are linked by constraint rather than derivation: the scenario bounds the feasible techniques, the technique bounds the observable entities, the entity determines the attainable metrics, and the objective drives the choice along the whole chain.</p>
-
-    <ol class="obsv-dims">
-      <li><b>Scenario</b> — where the work is deployed or evaluated, such as programmable data planes, multi-agent systems, or satellite networks. The scenario bounds which techniques are even feasible.</li>
-      <li><b>Technique</b> — the mechanism the work builds on: <code>eBPF</code>, <code>P4</code>, sketches, packet injection, machine learning. The technique bounds what can be observed at all.</li>
-      <li><b>Entity</b> — what is actually observed: packets and flows, switch pipelines, agent messages, service chains, sensor readings. The entity determines which metrics are attainable.</li>
-      <li><b>Metric</b> — what the observation is quantified into: estimation error, measurement coverage, detection rate, resource overhead. A metric is a measurable quantity, not a goal.</li>
-      <li><b>Objective</b> — the goal the work pursues. We use six values: security, dependability, performance, efficiency, accuracy, and privacy. The objective drives the choices along the entire chain.</li>
-    </ol>
-
-    <div class="obsv-note">
-      Surveys and editorials are tagged only along the dimensions they actually cover. A survey does not commit to a single technique, so the technique dimension is often omitted rather than filled with a nearby placeholder.
-    </div>
-  </div>
-</section>
 
 <!-- ========== JOIN ========== -->
 <section class="join" style="padding:56px 24px">
