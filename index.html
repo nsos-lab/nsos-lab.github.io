@@ -337,8 +337,9 @@
   .obsv{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;line-height:1.5}
   .obsv-k{color:#94A3B8;font-weight:600;letter-spacing:.02em}
   .obsv-v{padding:2px 8px;border-radius:4px;font-weight:600;background:#F1F5F9;color:#334155}
-  .obsv-v.obj{background:#E0F2FE;color:#0369A1}
-  .obsv-v.pnt{background:#FCE7F3;color:#BE185D}
+  .obsv-v.scn{background:#EDE9FE;color:#6D28D9}
+  .obsv-v.ent{background:#E0F2FE;color:#0369A1}
+  .obsv-v.met{background:#FCE7F3;color:#BE185D}
   .obsv-v.tec{background:#DCEFE0;color:#15803D}
   .obsv-v.gol{background:#FEF3C7;color:#B45309}
 
@@ -369,8 +370,9 @@
     font-size:11.5px;font-weight:700;padding:3px 11px;border-radius:999px;
     background:rgba(255,255,255,.55);border:1.5px solid;
   }
-  .obsv-legend .lg-chip.obj{color:#0369A1;border-color:rgba(3,105,161,.42)}
-  .obsv-legend .lg-chip.pnt{color:#BE185D;border-color:rgba(190,24,93,.42)}
+  .obsv-legend .lg-chip.scn{color:#6D28D9;border-color:rgba(109,40,217,.42)}
+  .obsv-legend .lg-chip.ent{color:#0369A1;border-color:rgba(3,105,161,.42)}
+  .obsv-legend .lg-chip.met{color:#BE185D;border-color:rgba(190,24,93,.42)}
   .obsv-legend .lg-chip.tec{color:#15803D;border-color:rgba(21,128,61,.42)}
   .obsv-legend .lg-chip.gol{color:#B45309;border-color:rgba(180,83,9,.42)}
 
@@ -820,10 +822,11 @@
     <div class="section-kicker">Publications</div>
     <p class="section-lead">Selected recent publications. <a href="publications.html">See the full list (70+)</a>.</p>
     <div class="obsv-legend">
-      <span class="lg-k"><em class="lg-hl">Observability</em> Profile:</span>
-      <span class="lg-chip obj">Object</span>
-      <span class="lg-chip pnt">Signal</span>
+      <span class="lg-k"><em class="lg-hl">Observability</em> Model:</span>
+      <span class="lg-chip scn">Scenario</span>
       <span class="lg-chip tec">Technique</span>
+      <span class="lg-chip ent">Entity</span>
+      <span class="lg-chip met">Metric</span>
       <span class="lg-chip gol">Objective</span>
     </div>
     <div class="pub-year">2026</div>
@@ -833,9 +836,10 @@
       <div class="pub-venue">IEEE RTSS 2026</div>
       <div class="pub-tags"><span class="ptag tier-a">CCF A</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Programmable Data Plane</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Task Replicas &middot; Resource Usage</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">Programmable Data Plane</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">P4 &middot; Runtime Scheduling</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Task Replicas &middot; Resource Usage</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Latency &middot; Resource Overhead</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Reliability</span></span>
       </div>
     </div>
@@ -845,9 +849,10 @@
       <div class="pub-venue">NSDI 2026</div>
       <div class="pub-tags"><span class="ptag tier-a">CCF A</span><span class="ptag pdf">PDF</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Programmable Data Plane</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Packets & Flows</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">Multi-Pipeline Switches</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Sketches &middot; P4</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Packets &amp; Flows</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Estimation Accuracy &middot; Memory Footprint</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Accuracy</span></span>
       </div>
     </div>
@@ -857,9 +862,10 @@
       <div class="pub-venue">USENIX Security 2026</div>
       <div class="pub-tags"><span class="ptag tier-a">CCF A</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">SDN</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Forwarding Tables &middot; Packets & Flows</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">SDN Data Plane</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Packet Injection</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Forwarding Tables &middot; Packets &amp; Flows</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Loop Persistence &middot; Amplification Factor</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Security</span></span>
       </div>
     </div>
@@ -869,9 +875,10 @@
       <div class="pub-venue">IEEE INFOCOM 2026</div>
       <div class="pub-tags"><span class="ptag tier-a">CCF A</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Programmable Networks</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Topology & Links</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">Programmable Networks</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">P4</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Topology &amp; Links</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Discovery Overhead &middot; Coverage</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Performance</span></span>
       </div>
     </div>
@@ -881,9 +888,10 @@
       <div class="pub-venue">KDD 2026</div>
       <div class="pub-tags"><span class="ptag tier-a">CCF A</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Enterprise Networks</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Topology & Links &middot; Task Execution</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">Enterprise Networks</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Runtime Scheduling</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Topology &amp; Links &middot; Task Execution</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Planning Latency &middot; Optimality Gap</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Performance</span></span>
       </div>
     </div>

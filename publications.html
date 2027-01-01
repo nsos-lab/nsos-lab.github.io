@@ -247,8 +247,9 @@
   .obsv{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;line-height:1.5}
   .obsv-k{color:#94A3B8;font-weight:600;letter-spacing:.02em}
   .obsv-v{padding:2px 8px;border-radius:4px;font-weight:600;background:#F1F5F9;color:#334155}
-  .obsv-v.obj{background:#E0F2FE;color:#0369A1}
-  .obsv-v.pnt{background:#FCE7F3;color:#BE185D}
+  .obsv-v.scn{background:#EDE9FE;color:#6D28D9}
+  .obsv-v.ent{background:#E0F2FE;color:#0369A1}
+  .obsv-v.met{background:#FCE7F3;color:#BE185D}
   .obsv-v.tec{background:#DCEFE0;color:#15803D}
   .obsv-v.gol{background:#FEF3C7;color:#B45309}
 
@@ -279,8 +280,9 @@
     font-size:11.5px;font-weight:700;padding:3px 11px;border-radius:999px;
     background:rgba(255,255,255,.55);border:1.5px solid;
   }
-  .obsv-legend .lg-chip.obj{color:#0369A1;border-color:rgba(3,105,161,.42)}
-  .obsv-legend .lg-chip.pnt{color:#BE185D;border-color:rgba(190,24,93,.42)}
+  .obsv-legend .lg-chip.scn{color:#6D28D9;border-color:rgba(109,40,217,.42)}
+  .obsv-legend .lg-chip.ent{color:#0369A1;border-color:rgba(3,105,161,.42)}
+  .obsv-legend .lg-chip.met{color:#BE185D;border-color:rgba(190,24,93,.42)}
   .obsv-legend .lg-chip.tec{color:#15803D;border-color:rgba(21,128,61,.42)}
   .obsv-legend .lg-chip.gol{color:#B45309;border-color:rgba(180,83,9,.42)}
 
@@ -443,10 +445,11 @@
     <p class="section-lead">Complete publication list (2017–2027). Citation metrics on <a href="https://scholar.google.com/citations?user=N95MHnkAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>.</p>
 
     <div class="obsv-legend">
-      <span class="lg-k"><em class="lg-hl">Observability</em> Profile:</span>
-      <span class="lg-chip obj">Object</span>
-      <span class="lg-chip pnt">Signal</span>
+      <span class="lg-k"><em class="lg-hl">Observability</em> Model:</span>
+      <span class="lg-chip scn">Scenario</span>
       <span class="lg-chip tec">Technique</span>
+      <span class="lg-chip ent">Entity</span>
+      <span class="lg-chip met">Metric</span>
       <span class="lg-chip gol">Objective</span>
     </div>
     <div class="pub-filter">
@@ -463,9 +466,10 @@
       <div class="pub-venue">Computer Science Review, 63, February 2027</div>
       <div class="pub-tags"><span class="ptag tier-sci">SCI</span><span class="ptag pdf">PDF</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Programmable Networks</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Packets & Flows</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">Programmable Networks</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">eBPF</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Data Plane Programs &middot; Packets &amp; Flows</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Expressiveness &middot; Overhead</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Security</span></span>
       </div>
     </div>
@@ -476,9 +480,10 @@
       <div class="pub-venue">Journal of Network and Computer Applications, 257, 104632, November 2026</div>
       <div class="pub-tags"><span class="ptag tier-c">CCF C</span><span class="ptag pdf">PDF</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Industrial IoT</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Anomalous Traffic &middot; Packets & Flows</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">Industrial IoT</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Graph Learning</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Traffic Graphs &middot; Packets &amp; Flows</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Detection Rate &middot; False Positive Rate</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Security</span></span>
       </div>
     </div>
@@ -488,9 +493,10 @@
       <div class="pub-venue"><a href="https://rtss.org/" target="_blank" rel="noopener">IEEE RTSS</a> 2026</div>
       <div class="pub-tags"><span class="ptag tier-a">CCF A</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Programmable Data Plane</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Task Replicas &middot; Resource Usage</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">Programmable Data Plane</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">P4 &middot; Runtime Scheduling</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Task Replicas &middot; Resource Usage</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Latency &middot; Resource Overhead</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Reliability</span></span>
       </div>
     </div>
@@ -500,9 +506,10 @@
       <div class="pub-venue">IEEE ICNP 2026</div>
       <div class="pub-tags"><span class="ptag tier-b">CCF B</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">In-Network Computing</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Power Consumption &middot; Task Execution</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">In-Network Computing</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">P4 &middot; Metrics</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Power Consumption &middot; Task Execution</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Profiling Accuracy &middot; Overhead</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Performance</span></span>
       </div>
     </div>
@@ -512,9 +519,10 @@
       <div class="pub-venue"><a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=10206" target="_blank" rel="noopener">IEEE Transactions on Information Forensics and Security</a>, 2026</div>
       <div class="pub-tags"><span class="ptag tier-a">CCF A</span><span class="ptag pdf">PDF</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Web Systems</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Anomalous Traffic &middot; Packets & Flows</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">Web Systems</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Graph Analysis</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Regex Patterns &middot; Anomalous Traffic</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Stealing Success Rate &middot; Query Cost</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Security</span></span>
       </div>
     </div>
@@ -524,9 +532,10 @@
       <div class="pub-venue"><a href="https://www.usenix.org/conference/nsdi26" target="_blank" rel="noopener">NSDI</a> 2026</div>
       <div class="pub-tags"><span class="ptag tier-a">CCF A</span><span class="ptag pdf">PDF</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Programmable Data Plane</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Packets & Flows</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">Multi-Pipeline Switches</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Sketches &middot; P4</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Packets &amp; Flows</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Estimation Accuracy &middot; Memory Footprint</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Accuracy</span></span>
       </div>
     </div>
@@ -536,9 +545,10 @@
       <div class="pub-venue"><a href="https://www.usenix.org/conference/usenixsecurity26" target="_blank" rel="noopener">USENIX Security</a> 2026</div>
       <div class="pub-tags"><span class="ptag tier-a">CCF A</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">SDN</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Forwarding Tables &middot; Packets & Flows</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">SDN Data Plane</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Packet Injection</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Forwarding Tables &middot; Packets &amp; Flows</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Loop Persistence &middot; Amplification Factor</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Security</span></span>
       </div>
     </div>
@@ -548,9 +558,10 @@
       <div class="pub-venue"><a href="https://infocom2026.ieee-infocom.org/" target="_blank" rel="noopener">IEEE INFOCOM</a> 2026</div>
       <div class="pub-tags"><span class="ptag tier-a">CCF A</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Programmable Networks</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Topology & Links</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">Programmable Networks</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">P4</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Topology &amp; Links</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Discovery Overhead &middot; Coverage</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Performance</span></span>
       </div>
     </div>
@@ -560,9 +571,10 @@
       <div class="pub-venue"><a href="https://kdd2026.kdd.org/" target="_blank" rel="noopener">KDD</a> 2026</div>
       <div class="pub-tags"><span class="ptag tier-a">CCF A</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Enterprise Networks</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Topology & Links &middot; Task Execution</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">Enterprise Networks</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Runtime Scheduling</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Topology &amp; Links &middot; Task Execution</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Planning Latency &middot; Optimality Gap</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Performance</span></span>
       </div>
     </div>
@@ -572,9 +584,10 @@
       <div class="pub-venue"><a href="https://infocom2026.ieee-infocom.org/" target="_blank" rel="noopener">IEEE INFOCOM</a> 2026</div>
       <div class="pub-tags"><span class="ptag tier-a">CCF A</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Programmable Data Plane</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Packets & Flows</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">Programmable Data Plane</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Sketches &middot; INT</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Packets &amp; Flows &middot; Telemetry Records</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Measurement Accuracy &middot; Resource Overhead</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Accuracy</span></span>
       </div>
     </div>
@@ -584,9 +597,10 @@
       <div class="pub-venue"><a href="https://2026.aclweb.org/" target="_blank" rel="noopener">Findings of ACL</a> 2026</div>
       <div class="pub-tags"><span class="ptag tier-a">CCF A</span><span class="ptag pdf">PDF</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Web Agents</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">URLs &middot; Prompts</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">LLM Agents</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Benchmarking</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">URLs &middot; Prompts</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Attack Success Rate &middot; Robustness</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Security</span></span>
       </div>
     </div>
@@ -596,9 +610,10 @@
       <div class="pub-venue">IEEE Transactions on Reliability, 2026</div>
       <div class="pub-tags"><span class="ptag tier-sci">SCI</span><span class="ptag pdf">PDF</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Industrial IoT</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Anomalous Traffic</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">Industrial IoT</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Moving Target Defense &middot; Deception Defense</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Network Topology &middot; Anomalous Traffic</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Lateral Movement Rate &middot; Defense Cost</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Security</span></span>
       </div>
     </div>
@@ -608,9 +623,10 @@
       <div class="pub-venue">IEEE Transactions on Consumer Electronics, 72(1), 2026</div>
       <div class="pub-tags"><span class="ptag tier-sci">SCI</span><span class="ptag pdf">PDF</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Industrial IoT</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Anomalous Traffic &middot; Topology & Links</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">Industrial IoT</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Deception Defense</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Topology &amp; Links &middot; Anomalous Traffic</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Reconnaissance Success Rate &middot; Defense Cost</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Security</span></span>
       </div>
     </div>
@@ -620,9 +636,10 @@
       <div class="pub-venue">IEEE Communications Magazine, 64(1), 2026</div>
       <div class="pub-tags"><span class="ptag tier-sci">SCI</span><span class="ptag pdf">PDF</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">NFV &amp; SFC</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Task Execution</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">NFV &amp; SFC</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">LLM</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Service Chains &middot; Task Execution</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Deployment Latency &middot; Resource Utilization</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Performance</span></span>
       </div>
     </div>
@@ -632,9 +649,10 @@
       <div class="pub-venue">IEEE Transactions on Consumer Electronics, 72(1), 2026</div>
       <div class="pub-tags"><span class="ptag tier-sci">SCI</span><span class="ptag pdf">PDF</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Consumer IoT</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Anomalous Traffic</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">Consumer IoT</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Graph Learning</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Traffic Graphs &middot; Anomalous Traffic</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Detection Rate &middot; F1-Score</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Security</span></span>
       </div>
     </div>
@@ -645,9 +663,10 @@
       <div class="pub-venue">IEEE ICNP 2025</div>
       <div class="pub-tags"><span class="ptag tier-b">CCF B</span><span class="ptag pdf">PDF</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">End-Host Stack</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Packets & Flows</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">End-Host Stack</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">eBPF &middot; Sketches</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Packets &amp; Flows &middot; Sketch State</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Throughput &middot; Memory Footprint</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Performance</span></span>
       </div>
     </div>
@@ -657,9 +676,10 @@
       <div class="pub-venue">Journal of Network and Computer Applications, 244, 2025</div>
       <div class="pub-tags"><span class="ptag tier-c">CCF C</span><span class="ptag pdf">PDF</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Programmable Data Plane</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Packets & Flows</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">Programmable Data Plane</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Sketches &middot; P4</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Packets &amp; Flows</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Measurement Accuracy &middot; Memory Footprint</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Accuracy</span></span>
       </div>
     </div>
@@ -669,9 +689,10 @@
       <div class="pub-venue">Computers &amp; Security, 157, 2025</div>
       <div class="pub-tags"><span class="ptag tier-b">CCF B</span><span class="ptag pdf">PDF</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">In-Network Computing</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Task Execution &middot; Model Outputs</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">In-Network Computing</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">P4 &middot; Deep Learning</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Task Execution &middot; Model Outputs</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Inference Latency &middot; Accuracy Loss</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Performance</span></span>
       </div>
     </div>
@@ -681,9 +702,10 @@
       <div class="pub-venue"><a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=90" target="_blank" rel="noopener">IEEE/ACM Transactions on Networking</a>, 33(6), 2025</div>
       <div class="pub-tags"><span class="ptag tier-a">CCF A</span><span class="ptag pdf">PDF</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Programmable Networks</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Task Execution &middot; Anomalous Traffic</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">Programmable Networks</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">P4</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Task Execution &middot; Anomalous Traffic</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Coordination Latency &middot; Attack Detection Rate</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Security</span></span>
       </div>
     </div>
@@ -693,9 +715,10 @@
       <div class="pub-venue">IEEE/ACM IWQoS 2025</div>
       <div class="pub-tags"><span class="ptag tier-b">CCF B</span><span class="ptag pdf">PDF</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Programmable Networks</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Task Execution</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">Programmable Networks</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Deep Learning &middot; P4</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Switch Programs &middot; Task Execution</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Deployment Latency &middot; Update Success Rate</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Reliability</span></span>
       </div>
     </div>
@@ -705,9 +728,10 @@
       <div class="pub-venue">arXiv preprint arXiv:2506.19676, 2025</div>
       <div class="pub-tags"><span class="ptag tier-pre">Preprint</span><span class="ptag pdf">PDF</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Multi-Agent Systems</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Prompts &middot; Agent Messages</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">Multi-Agent Systems</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">LLM</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Agent Messages &middot; Prompts</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Attack Surface &middot; Defense Coverage</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Security</span></span>
       </div>
     </div>
@@ -717,9 +741,10 @@
       <div class="pub-venue"><a href="https://infocom2025.ieee-infocom.org/" target="_blank" rel="noopener">IEEE INFOCOM</a> 2025</div>
       <div class="pub-tags"><span class="ptag tier-a">CCF A</span><span class="ptag pdf">PDF</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">In-Network Computing</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Queues & Caches</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">In-Network Computing</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">P4</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Queues &amp; Caches</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Cache Hit Rate &middot; Update Latency</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Performance</span></span>
       </div>
     </div>
@@ -729,9 +754,10 @@
       <div class="pub-venue">IEEE Transactions on Consumer Electronics, 71(2), 2025</div>
       <div class="pub-tags"><span class="ptag tier-sci">SCI</span><span class="ptag pdf">PDF</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Enterprise Networks</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Anomalous Traffic</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">Enterprise Networks</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Deep Learning</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Encrypted Traffic</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Detection Rate &middot; False Positive Rate</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Security</span></span>
       </div>
     </div>
@@ -741,9 +767,10 @@
       <div class="pub-venue">IEEE Transactions on Network Science and Engineering, 12(4), 2025</div>
       <div class="pub-tags"><span class="ptag tier-sci">SCI</span><span class="ptag pdf">PDF</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Programmable Data Plane</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Queues & Caches</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">Programmable Data Plane</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">P4</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Queues &amp; Caches</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Queueing Delay &middot; Loss Rate</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Performance</span></span>
       </div>
     </div>
@@ -753,9 +780,10 @@
       <div class="pub-venue"><a href="https://2025.eurosys.org/" target="_blank" rel="noopener">EuroSys</a> 2025</div>
       <div class="pub-tags"><span class="ptag tier-a">CCF A</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Programmable Data Plane</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Register Resources &middot; Packets & Flows</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">Programmable Data Plane</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Sketches &middot; P4</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Register Resources &middot; Packets &amp; Flows</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Estimation Accuracy &middot; Register Overhead</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Accuracy</span></span>
       </div>
     </div>
@@ -766,9 +794,10 @@
       <div class="pub-venue">EAI CollaborateCom 2024</div>
       <div class="pub-tags"><span class="ptag tier-c">CCF C</span><span class="ptag pdf">PDF</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Enterprise Networks</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Anomalous Traffic</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">Enterprise Networks</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Deep Learning</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Traffic Flows</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Detection Rate &middot; F1-Score</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Security</span></span>
       </div>
     </div>
@@ -778,9 +807,10 @@
       <div class="pub-venue">IEEE Transactions on Green Communications and Networking, 8(3), 2024</div>
       <div class="pub-tags"><span class="ptag tier-sci">SCI</span><span class="ptag pdf">PDF</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">In-Network Computing</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Packets & Flows</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">In-Network Computing</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Differential Privacy &middot; P4</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Packets &amp; Flows &middot; Aggregated Statistics</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Privacy Budget &middot; Utility Loss</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Privacy</span></span>
       </div>
     </div>
@@ -790,9 +820,10 @@
       <div class="pub-venue"><a href="https://conferences.sigcomm.org/sigcomm/2024/" target="_blank" rel="noopener">ACM SIGCOMM</a> 2024</div>
       <div class="pub-tags"><span class="ptag tier-a">CCF A</span><span class="ptag pdf">PDF</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Programmable Networks</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Packets & Flows</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">Programmable Networks</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Sketches</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Sketch Placements &middot; Packets &amp; Flows</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Measurement Accuracy &middot; Deployment Cost</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Performance</span></span>
       </div>
     </div>
@@ -802,9 +833,10 @@
       <div class="pub-venue">IEEE Network, 2024</div>
       <div class="pub-tags"><span class="ptag tier-sci">SCI</span><span class="ptag pdf">PDF</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Programmable Networks</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Register Resources &middot; Task Execution</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">Programmable Networks</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">P4</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Register Resources &middot; Task Execution</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Isolation &middot; Resource Efficiency</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Performance</span></span>
       </div>
     </div>
@@ -814,9 +846,10 @@
       <div class="pub-venue"><a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=90" target="_blank" rel="noopener">IEEE/ACM Transactions on Networking</a>, 2024</div>
       <div class="pub-tags"><span class="ptag tier-a">CCF A</span><span class="ptag pdf">PDF</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Programmable Networks</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Packets & Flows</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">Programmable Networks</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Sketches &middot; P4</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Control Channels &middot; Packets &amp; Flows</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Scalability &middot; Control Overhead</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Performance</span></span>
       </div>
     </div>
@@ -826,9 +859,10 @@
       <div class="pub-venue">IEEE Transactions on Network and Service Management, 2024</div>
       <div class="pub-tags"><span class="ptag tier-c">CCF C</span><span class="ptag pdf">PDF</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Programmable Data Plane</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Packets & Flows &middot; Telemetry Data</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">Programmable Data Plane</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">INT &middot; P4</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Telemetry Records &middot; Packets &amp; Flows</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Telemetry Integrity &middot; Overhead</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Security</span></span>
       </div>
     </div>
@@ -838,9 +872,10 @@
       <div class="pub-venue"><a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=90" target="_blank" rel="noopener">IEEE/ACM Transactions on Networking</a>, 32(5), 2024</div>
       <div class="pub-tags"><span class="ptag tier-a">CCF A</span><span class="ptag pdf">PDF</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">End-Host Stack</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Latency</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">End-Host Stack</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Tracing</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Kernel Stack Events</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Latency Breakdown &middot; Coverage</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Performance</span></span>
       </div>
     </div>
@@ -850,9 +885,10 @@
       <div class="pub-venue"><a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=10206" target="_blank" rel="noopener">IEEE Transactions on Information Forensics and Security</a>, 2024</div>
       <div class="pub-tags"><span class="ptag tier-a">CCF A</span><span class="ptag pdf">PDF</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">SDN</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Forwarding Tables</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">SDN</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Flow Table Monitoring</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Forwarding Tables</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Overflow Detection Rate &middot; Defense Overhead</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Security</span></span>
       </div>
     </div>
@@ -862,9 +898,10 @@
       <div class="pub-venue"><a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=90" target="_blank" rel="noopener">IEEE/ACM Transactions on Networking</a>, 2024</div>
       <div class="pub-tags"><span class="ptag tier-a">CCF A</span><span class="ptag pdf">PDF</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Programmable Networks</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Task Execution &middot; Register Resources</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">Programmable Networks</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">P4</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Switch Programs &middot; Register Resources</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Deployment Cost &middot; Resource Utilization</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Performance</span></span>
       </div>
     </div>
@@ -874,9 +911,10 @@
       <div class="pub-venue"><a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=90" target="_blank" rel="noopener">IEEE/ACM Transactions on Networking</a>, 2024</div>
       <div class="pub-tags"><span class="ptag tier-a">CCF A</span><span class="ptag pdf">PDF</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Programmable Data Plane</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Register Resources</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">Programmable Data Plane</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">P4</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Packet Header Vector &middot; Register Resources</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">PHV Utilization &middot; Encoding Overhead</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Performance</span></span>
       </div>
     </div>
@@ -886,9 +924,10 @@
       <div class="pub-venue">Journal of Network and Computer Applications, 2024</div>
       <div class="pub-tags"><span class="ptag tier-c">CCF C</span><span class="ptag pdf">PDF</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Programmable Networks</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Packets & Flows &middot; Task Execution</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">Programmable Networks</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Sketches &middot; P4</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Telemetry Events &middot; Packets &amp; Flows</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Collection Latency &middot; Reliability</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Reliability</span></span>
       </div>
     </div>
@@ -898,9 +937,10 @@
       <div class="pub-venue"><a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=90" target="_blank" rel="noopener">IEEE/ACM Transactions on Networking</a>, 2024</div>
       <div class="pub-tags"><span class="ptag tier-a">CCF A</span><span class="ptag pdf">PDF</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Programmable Networks</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Task Execution</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">Programmable Networks</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">P4</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Switch Programs &middot; Control Messages</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Coordination Overhead &middot; Deployment Latency</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Performance</span></span>
       </div>
     </div>
@@ -910,9 +950,10 @@
       <div class="pub-venue"><a href="https://infocom2024.ieee-infocom.org/" target="_blank" rel="noopener">IEEE INFOCOM</a> 2024</div>
       <div class="pub-tags"><span class="ptag tier-a">CCF A</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Programmable Data Plane</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Packets & Flows</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">Programmable Data Plane</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Sketches &middot; DPU</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Packets &amp; Flows</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Throughput &middot; CPU Offload Ratio</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Performance</span></span>
       </div>
     </div>
@@ -922,9 +963,10 @@
       <div class="pub-venue"><a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=90" target="_blank" rel="noopener">IEEE/ACM Transactions on Networking</a>, 2024</div>
       <div class="pub-tags"><span class="ptag tier-a">CCF A</span><span class="ptag pdf">PDF</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Enterprise Networks</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Anomalous Traffic</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">Enterprise Networks</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Simulation</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Attack Traffic &middot; Defense Rules</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Test Coverage &middot; Generation Cost</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Security</span></span>
       </div>
     </div>
@@ -935,9 +977,10 @@
       <div class="pub-venue"><a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=10206" target="_blank" rel="noopener">IEEE Transactions on Information Forensics and Security</a>, 18, 2023</div>
       <div class="pub-tags"><span class="ptag tier-a">CCF A</span><span class="ptag pdf">PDF</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Programmable Data Plane</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Packets & Flows</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">Programmable Data Plane</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Sketches &middot; P4</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Sketch State &middot; Packets &amp; Flows</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Accuracy Degradation &middot; Detectability</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Security</span></span>
       </div>
     </div>
@@ -947,9 +990,10 @@
       <div class="pub-venue">IEEE Communications Surveys &amp; Tutorials, 25(3), 2023</div>
       <div class="pub-tags"><span class="ptag tier-sci">SCI</span><span class="ptag pdf">PDF</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Programmable Data Plane</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Packets & Flows</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">Programmable Data Plane</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">P4</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Switch Pipelines &middot; Packets &amp; Flows</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Programmability &middot; Deployment Cost</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Security</span></span>
       </div>
     </div>
@@ -959,9 +1003,10 @@
       <div class="pub-venue"><a href="https://infocom2023.ieee-infocom.org/" target="_blank" rel="noopener">IEEE INFOCOM</a> 2023</div>
       <div class="pub-tags"><span class="ptag tier-a">CCF A</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Programmable Data Plane</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Register Resources</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">Programmable Data Plane</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">P4</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Packet Header Vector &middot; Register Resources</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">PHV Utilization &middot; Encoding Overhead</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Performance</span></span>
       </div>
     </div>
@@ -971,9 +1016,10 @@
       <div class="pub-venue"><a href="https://infocom2023.ieee-infocom.org/" target="_blank" rel="noopener">IEEE INFOCOM</a> 2023</div>
       <div class="pub-tags"><span class="ptag tier-a">CCF A</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Enterprise Networks</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Anomalous Traffic</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">Enterprise Networks</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Simulation</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Attack Traffic &middot; Defense Rules</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Test Coverage &middot; Generation Cost</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Security</span></span>
       </div>
     </div>
@@ -983,9 +1029,10 @@
       <div class="pub-venue"><a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=90" target="_blank" rel="noopener">IEEE/ACM Transactions on Networking</a>, 31(3), 2023</div>
       <div class="pub-tags"><span class="ptag tier-a">CCF A</span><span class="ptag pdf">PDF</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Programmable Networks</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Task Execution</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">Programmable Networks</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">P4</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Switch State &middot; Control Messages</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Synchronization Latency &middot; Consistency</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Reliability</span></span>
       </div>
     </div>
@@ -995,9 +1042,10 @@
       <div class="pub-venue"><a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=90" target="_blank" rel="noopener">IEEE/ACM Transactions on Networking</a>, 31(2), 2023</div>
       <div class="pub-tags"><span class="ptag tier-a">CCF A</span><span class="ptag pdf">PDF</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">SDN</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Topology & Links</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">SDN</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Path Verification</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Topology &amp; Links</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Attack Success Rate &middot; Discovery Accuracy</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Security</span></span>
       </div>
     </div>
@@ -1007,9 +1055,10 @@
       <div class="pub-venue">IEEE Transactions on Cloud Computing, 11(2), 2023</div>
       <div class="pub-tags"><span class="ptag tier-c">CCF C</span><span class="ptag pdf">PDF</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Programmable Data Plane</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Task Execution</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">Programmable Data Plane</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">P4</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Network Functions &middot; Task Execution</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Offloading Latency &middot; Resource Utilization</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Performance</span></span>
       </div>
     </div>
@@ -1019,9 +1068,10 @@
       <div class="pub-venue">IEEE ICDCS 2022</div>
       <div class="pub-tags"><span class="ptag tier-b">CCF B</span><span class="ptag pdf">PDF</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Programmable Networks</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Task Execution</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">Programmable Networks</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">P4</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Switch Programs &middot; Control Messages</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Coordination Overhead &middot; Deployment Latency</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Performance</span></span>
       </div>
     </div>
@@ -1032,9 +1082,10 @@
       <div class="pub-venue">Strategic Study of CAE, 24(4), 2022 (in Chinese)</div>
       <div class="pub-tags"><span class="ptag tier-cn">中文</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">ICN</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Topology & Links</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">ICN</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Graph Analysis</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Topology &amp; Links &middot; Content Objects</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Routing Efficiency &middot; Cache Hit Rate</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Performance</span></span>
       </div>
     </div>
@@ -1044,9 +1095,10 @@
       <div class="pub-venue">IET Networks, 11(5), 2022</div>
       <div class="pub-tags"><span class="ptag tier-sci">SCI</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">NFV &amp; SFC</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Forwarding Tables &middot; Task Execution</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">NFV &amp; SFC</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">P4</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Match Tables &middot; Task Execution</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Processing Latency &middot; Table Footprint</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Performance</span></span>
       </div>
     </div>
@@ -1056,9 +1108,10 @@
       <div class="pub-venue">Telecommunication Systems, 80(2), 2022</div>
       <div class="pub-tags"><span class="ptag tier-sci">SCI</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">5G Networks</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Link Quality</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">5G Networks</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Simulation</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Radio Links</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Link Quality &middot; Throughput</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Performance</span></span>
       </div>
     </div>
@@ -1068,9 +1121,10 @@
       <div class="pub-venue">Frontiers in Communications and Networks, 3, 2022</div>
       <div class="pub-tags"><span class="ptag tier-sci">SCI</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">5G Networks</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Packets & Flows</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">5G Networks</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">5G Communications</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Network Slices &middot; Packets &amp; Flows</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Throughput &middot; Latency</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Performance</span></span>
       </div>
     </div>
@@ -1080,9 +1134,10 @@
       <div class="pub-venue">Wireless Networks, 28, 2022</div>
       <div class="pub-tags"><span class="ptag tier-c">CCF C</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Edge & Cloud</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Model Outputs</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">Edge &amp; Cloud</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Machine Learning</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">User-Item Interactions &middot; Model Outputs</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Recommendation Accuracy &middot; Training Time</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Performance</span></span>
       </div>
     </div>
@@ -1093,9 +1148,10 @@
       <div class="pub-venue">Wiley Transactions on Emerging Telecommunications Technologies, 2021</div>
       <div class="pub-tags"><span class="ptag tier-sci">SCI</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Connected Vehicles</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Task Execution</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">Edge &amp; Cloud</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Blockchain</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Task Execution &middot; Orchestration Records</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Orchestration Latency &middot; Trust Overhead</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Reliability</span></span>
       </div>
     </div>
@@ -1105,9 +1161,10 @@
       <div class="pub-venue">IET Smart Cities, 3(3), 2021</div>
       <div class="pub-tags"><span class="ptag tier-sci">SCI</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">IoT Systems</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Sensor Readings</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">Smart City IoT</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Sensing</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Sensor Readings</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Sensing Coverage &middot; Data Quality</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Performance</span></span>
       </div>
     </div>
@@ -1117,9 +1174,10 @@
       <div class="pub-venue">IET Communications, 2021</div>
       <div class="pub-tags"><span class="ptag tier-c">CCF C</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Mobile Devices</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">System Calls &middot; App Behavior</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">Mobile Devices</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Deep Learning</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">System Calls &middot; App Behavior</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Detection Accuracy &middot; Runtime Overhead</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Security</span></span>
       </div>
     </div>
@@ -1129,9 +1187,10 @@
       <div class="pub-venue">ACM Transactions on Internet Technology, 21(2), 2021</div>
       <div class="pub-tags"><span class="ptag tier-b">CCF B</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Text Corpora</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Text Content</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">Text Corpora</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Machine Learning</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Text Content</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Summary Quality &middot; Keyword Coverage</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Accuracy</span></span>
       </div>
     </div>
@@ -1141,9 +1200,10 @@
       <div class="pub-venue">Wiley Transactions on Emerging Telecommunications Technologies, 2021</div>
       <div class="pub-tags"><span class="ptag tier-sci">SCI</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Satellite Networks</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Link Quality</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">Satellite Networks</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Satellite-Terrestrial Integration</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Communication Links</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Link Availability &middot; Throughput</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Availability</span></span>
       </div>
     </div>
@@ -1153,9 +1213,10 @@
       <div class="pub-venue">Wiley Transactions on Emerging Telecommunications Technologies, 2021</div>
       <div class="pub-tags"><span class="ptag tier-sci">SCI</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">UAV Systems</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Task Execution</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">UAV Systems</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Blockchain</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Task Execution &middot; Drone Telemetry</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Coordination Latency &middot; Data Integrity</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Availability</span></span>
       </div>
     </div>
@@ -1165,9 +1226,10 @@
       <div class="pub-venue">Wireless Personal Communications, 117, 2021</div>
       <div class="pub-tags"><span class="ptag tier-sci">SCI</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">IoT Systems</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Credentials</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">IoT Systems</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Cryptography</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Credentials &middot; Authentication Messages</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Privacy Leakage &middot; Authentication Cost</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Privacy</span></span>
       </div>
     </div>
@@ -1177,9 +1239,10 @@
       <div class="pub-venue">Future Generation Computer Systems, 115, 2021</div>
       <div class="pub-tags"><span class="ptag tier-c">CCF C</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Mobile Devices</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">System Calls &middot; App Behavior</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">Mobile Devices</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Deep Learning</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">System Calls &middot; App Behavior</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Detection Accuracy &middot; False Positive Rate</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Security</span></span>
       </div>
     </div>
@@ -1189,9 +1252,10 @@
       <div class="pub-venue">Telecommunication Systems, 76(1), 2021</div>
       <div class="pub-tags"><span class="ptag tier-sci">SCI</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Web Systems</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">URLs &middot; Web Content</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">Web Systems</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Machine Learning &middot; Deep Learning</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">URLs &middot; Web Content</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Detection Rate &middot; False Positive Rate</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Security</span></span>
       </div>
     </div>
@@ -1201,9 +1265,10 @@
       <div class="pub-venue">Security and Communication Networks, 2021</div>
       <div class="pub-tags"><span class="ptag tier-c">CCF C</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Edge & Cloud</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Anomalous Traffic</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">Edge &amp; Cloud</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Machine Learning</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Traffic Flows</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Detection Rate &middot; Adaptation Latency</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Security</span></span>
       </div>
     </div>
@@ -1214,9 +1279,10 @@
       <div class="pub-venue">EAI CollaborateCom 2020</div>
       <div class="pub-tags"><span class="ptag tier-c">CCF C</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">NFV &amp; SFC</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Task Execution</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">NFV &amp; SFC</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Graph Analysis</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">VNF Graphs &middot; Task Execution</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Placement Cost &middot; Resource Utilization</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Performance</span></span>
       </div>
     </div>
@@ -1226,9 +1292,10 @@
       <div class="pub-venue">Wiley Transactions on Emerging Telecommunications Technologies, 2020</div>
       <div class="pub-tags"><span class="ptag tier-ed">Editorial</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Multimedia Systems</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Multimedia Content</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">Multimedia Systems</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Cryptography</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Multimedia Content</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Security Strength &middot; Perceptual Quality</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Security</span></span>
       </div>
     </div>
@@ -1238,9 +1305,10 @@
       <div class="pub-venue">Wiley Transactions on Emerging Telecommunications Technologies, 2020</div>
       <div class="pub-tags"><span class="ptag tier-sci">SCI</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">UAV Systems</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Communication Links</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">UAV Systems</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Cryptography</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Communication Links</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Attack Surface &middot; Defense Coverage</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Security</span></span>
       </div>
     </div>
@@ -1250,9 +1318,10 @@
       <div class="pub-venue">Wiley Transactions on Emerging Telecommunications Technologies, 2020</div>
       <div class="pub-tags"><span class="ptag tier-sci">SCI</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Connected Vehicles</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Anomalous Traffic</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">Connected Vehicles</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Machine Learning</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Traffic Flows</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Detection Accuracy &middot; Inference Time</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Security</span></span>
       </div>
     </div>
@@ -1263,9 +1332,10 @@
       <div class="pub-venue">Multimedia Tools and Applications, 78(17), 2019</div>
       <div class="pub-tags"><span class="ptag tier-c">CCF C</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">Edge & Cloud</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Topology & Links</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">Edge &amp; Cloud</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Graph Analysis</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Topology &amp; Links &middot; Content Objects</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Content Delivery Efficiency &middot; Hop Count</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Performance</span></span>
       </div>
     </div>
@@ -1276,9 +1346,10 @@
       <div class="pub-venue">IEEE GLOBECOM 2018</div>
       <div class="pub-tags"><span class="ptag tier-c">CCF C</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">ICN</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Topology & Links</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">ICN</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Graph Analysis</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Topology &amp; Links &middot; Content Objects</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Hop Count &middot; Delivery Efficiency</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Performance</span></span>
       </div>
     </div>
@@ -1289,9 +1360,10 @@
       <div class="pub-venue">Ad Hoc Networks, 58, 2017</div>
       <div class="pub-tags"><span class="ptag tier-c">CCF C</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">ICN</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Topology & Links</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">ICN</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Graph Analysis</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Topology &amp; Links &middot; Content Objects</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Routing Overhead &middot; Delivery Ratio</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Performance</span></span>
       </div>
     </div>
@@ -1301,9 +1373,10 @@
       <div class="pub-venue">EAI CollaborateCom 2017</div>
       <div class="pub-tags"><span class="ptag tier-c">CCF C</span></div>
       <div class="pub-obsv">
-        <span class="obsv"><span class="obsv-k">Object</span><span class="obsv-v obj">ICN</span></span>
-        <span class="obsv"><span class="obsv-k">Signal</span><span class="obsv-v pnt">Topology & Links</span></span>
+        <span class="obsv"><span class="obsv-k">Scenario</span><span class="obsv-v scn">ICN</span></span>
         <span class="obsv"><span class="obsv-k">Technique</span><span class="obsv-v tec">Graph Analysis</span></span>
+        <span class="obsv"><span class="obsv-k">Entity</span><span class="obsv-v ent">Topology &amp; Links &middot; Content Objects</span></span>
+        <span class="obsv"><span class="obsv-k">Metric</span><span class="obsv-v met">Delivery Efficiency &middot; Hop Count</span></span>
         <span class="obsv"><span class="obsv-k">Objective</span><span class="obsv-v gol">Performance</span></span>
       </div>
     </div>
