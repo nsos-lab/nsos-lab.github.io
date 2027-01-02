@@ -395,10 +395,10 @@
       <div class="qhead">
         <div class="qnum">Q1</div>
         <div>
-          <h3>How severe is the Agent DoS caused by indirect prompt injection?</h3>
+          <h3>How severe is agentic denial of service under indirect prompt injection, and how can it be detected at scale?</h3>
           <div class="qmeta">
             <span class="qtag">Indirect Prompt Injection</span>
-            <span class="qtag">Agent DoS</span>
+            <span class="qtag">Resource Exhaustion</span>
             <span class="qtag">Black-box Detection</span>
             <span class="qtag">Large-scale Measurement</span>
           </div>
@@ -407,7 +407,7 @@
       <div class="qbody">
         <div>
           <h4>Why it matters</h4>
-          <p>LLM agents browse and act on the open web autonomously. Indirect prompt injection lets an ordinary-looking page plant instructions that hijack an agent's control flow, for example by trapping it in execution loops that burn through its step, time, and token budgets. This is denial of service at the agent layer: it burns real tokens and compute, it makes tasks fail silently, and its severity has not yet been systematically measured.</p>
+          <p>LLM agents browse and act on the open web autonomously. Indirect prompt injection lets an ordinary-looking page plant instructions that redirect an agent's task and tool choices, for example by trapping it in execution loops that burn through its step, time, and token budgets. This is denial of service at the agent level: it burns real tokens and compute, it makes tasks fail silently, and its severity under indirect prompt injection remains poorly quantified.</p>
         </div>
       </div>
     </div>
