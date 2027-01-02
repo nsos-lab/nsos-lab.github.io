@@ -38,7 +38,7 @@
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
   body{
-    font-family:-apple-system,BlinkMacSystemFont,"Inter","Segoe UI","Helvetica Neue",Arial,sans-serif;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,sans-serif;
     color:var(--text);
     background:var(--bg);
     line-height:1.65;
@@ -130,7 +130,7 @@
   .section-inner{max-width:1100px;margin:0 auto}
   .section-kicker{
     font-size:13px;font-weight:700;letter-spacing:.14em;
-    color:var(--accent);text-transform:uppercase;margin-bottom:10px;
+    color:var(--accent);text-transform:uppercase;margin:0 0 10px;
   }
   .section-title{
     font-size:clamp(28px,3.2vw,40px);
@@ -188,7 +188,7 @@
   }
   img.avatar{padding:0;border:1px solid var(--border)}
   .member-info{flex:1;min-width:0}
-  .member-name{font-weight:700;color:var(--navy);font-size:15px}
+  .member-name{font-weight:700;color:var(--navy);font-size:15px;margin:0}
   .member-role{font-size:13px;color:var(--text-soft);margin-top:2px}
   .member-interest{font-size:12px;color:var(--accent);margin-top:6px}
   .member-links{display:flex;gap:10px;margin-top:8px}
@@ -207,7 +207,7 @@
     transition:border-color .2s;
   }
   .pub:hover{border-color:var(--navy)}
-  .pub-title{font-weight:600;color:var(--navy);font-size:16px;line-height:1.4}
+  .pub-title{font-weight:600;color:var(--navy);font-size:16px;line-height:1.4;margin:0}
   .pub-title a:hover{color:var(--accent)}
   .pub-authors{font-size:14px;color:var(--text-soft);margin-top:6px}
   .pub-authors strong{color:var(--text);font-weight:600}
@@ -319,7 +319,7 @@
     border:1px solid rgba(78,205,196,.15);
     box-shadow:0 0 30px rgba(78,205,196,.06),inset 0 0 30px rgba(0,0,0,.3);
   }
-  .footer-map-frame iframe{display:block;width:100%;height:220px;border:none}
+  .footer-map-frame img{display:block;width:100%;height:auto;border:none}
   .footer-map-meta{
     margin-top:10px;font-size:12px;color:#475569;
     display:flex;align-items:center;gap:8px;
@@ -359,7 +359,92 @@
 .skip-link{position:absolute;left:-9999px;top:0;z-index:9999;background:#0A2540;color:#fff;padding:10px 16px;border-radius:0 0 8px 0;font-size:14px;font-weight:600;text-decoration:none}
 .skip-link:focus{left:0}
 </style>
-<link rel="stylesheet" href="assets/viz-enhance.css?v=1" />
+<style>
+/* inlined viz-enhance (was assets/viz-enhance.css) */
+/* ============================================================
+   NSOS Lab — Shared Visual Enhancement Layer
+   Pure presentational. Never changes content or logo.
+   Loaded by all subpages (team / publications / research / daily).
+   ============================================================ */
+
+:root{
+  --viz-accent:#FF5E3A;
+  --viz-teal:#4ECDC4;
+  --viz-navy:#0A2540;
+}
+
+/* ---------- Hero: subtle animated glow orbs ---------- */
+.hero{position:relative;overflow:hidden}
+.hero-inner{position:relative;z-index:2}
+.viz-orb{position:absolute;border-radius:50%;filter:blur(70px);opacity:.45;pointer-events:none;z-index:1}
+.viz-orb-1{width:380px;height:380px;background:radial-gradient(circle,rgba(255,94,58,.5),transparent 70%);top:-120px;right:-80px;animation:vizFloat1 14s ease-in-out infinite}
+.viz-orb-2{width:340px;height:340px;background:radial-gradient(circle,rgba(78,205,196,.38),transparent 70%);bottom:-130px;left:-90px;animation:vizFloat2 18s ease-in-out infinite}
+@keyframes vizFloat1{0%,100%{transform:translate(0,0)}50%{transform:translate(-40px,40px)}}
+@keyframes vizFloat2{0%,100%{transform:translate(0,0)}50%{transform:translate(50px,-30px)}}
+
+/* ---------- Hero title gradient shimmer ---------- */
+.hero h1{position:relative;z-index:2}
+.hero h1 .accent{
+  background:linear-gradient(90deg,var(--viz-teal),var(--viz-accent),var(--viz-teal));
+  background-size:200% auto;-webkit-background-clip:text;background-clip:text;
+  color:transparent;animation:vizShine 5s linear infinite;
+}
+@keyframes vizShine{to{background-position:200% center}}
+
+/* ---------- Card 3D + lift base ---------- */
+.member,.pub,.qcard,.card,.phil,.tcard{
+  transform-style:preserve-3d;will-change:transform;
+  transition:transform .25s ease,box-shadow .3s,border-color .3s;
+}
+.member:hover,.pub:hover,.qcard:hover,.card:hover,.phil:hover,.tcard:hover{
+  box-shadow:0 20px 44px rgba(10,37,64,.14);
+}
+
+/* Glow sweep for white/elevated cards */
+.card.sweep,.phil.sweep,.member.sweep,.tcard.sweep{position:relative;overflow:hidden}
+.card.sweep::after,.phil.sweep::after,.member.sweep::after,.tcard.sweep::after{
+  content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;
+  background:linear-gradient(105deg,transparent,rgba(255,255,255,.65),transparent);
+  transform:skewX(-20deg);transition:left .7s ease;pointer-events:none;
+}
+.card.sweep:hover::after,.phil.sweep:hover::after,.member.sweep:hover::after,.tcard.sweep:hover::after{left:130%}
+
+/* ---------- Scroll reveal ---------- */
+.viz-reveal{opacity:0;transform:translateY(34px);
+  transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.viz-reveal.viz-visible{opacity:1;transform:translateY(0)}
+
+/* ---------- Nav scroll glow ---------- */
+.nav.scrolled{box-shadow:0 8px 30px rgba(10,37,64,.1)}
+
+/* ---------- Buttons ---------- */
+.btn-primary,.btn{position:relative;overflow:hidden}
+.btn-primary::before{
+  content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;
+  background:linear-gradient(100deg,transparent,rgba(255,255,255,.4),transparent);
+  transform:skewX(-20deg);animation:vizBtn 3.5s ease-in-out infinite}
+@keyframes vizBtn{0%,60%,100%{left:-80%}30%{left:140%}}
+
+/* ---------- Join grid backdrop ---------- */
+.join{position:relative;overflow:hidden}
+.join::before{
+  content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
+  background-size:40px 40px;
+  -webkit-mask-image:radial-gradient(ellipse at center,black,transparent 75%);
+  mask-image:radial-gradient(ellipse at center,black,transparent 75%);
+  pointer-events:none}
+.join-inner{position:relative;z-index:1}
+
+/* ---------- Back to top ---------- */
+#back-to-top:hover{box-shadow:0 6px 24px rgba(255,94,58,.4)}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .viz-reveal{opacity:1;transform:none}
+}
+</style>
 
 </head>
 <body>
@@ -369,7 +454,7 @@
 <nav class="nav">
   <div class="nav-inner">
     <a href="#" class="logo">
-      <img class="logo-mark" src="assets/nsos-lab-logo-hd.png" alt="NSOS Lab" />
+      <img class="logo-mark" src="assets/nsos-lab-logo-hd.webp" alt="NSOS Lab" width="596" height="120" />
     </a>
     <div class="nav-links">
       <a href="research.html">Research</a>
@@ -397,27 +482,27 @@
   <div style="max-width:1100px;margin:0 auto">
     <div class="masonry">
       <figure class="card">
-        <img src="assets/life/group-photo.jpg?v=2" alt="Group photo in front of the college building" loading="lazy" />
-        <figcaption><span class="chip">📸 Team</span><span class="cap">Group Shot</span></figcaption>
+        <img src="assets/life/group-photo.webp?v=3" alt="Group photo in front of the college building" width="720" height="540" loading="lazy" />
+        <figcaption><span class="chip">📸 Team</span><span class="cap">Group shot</span></figcaption>
       </figure>
       <figure class="card">
-        <img src="assets/life/c4-flamesec.jpg?v=2" alt="FlameSec team at C4 competition" loading="lazy" />
+        <img src="assets/life/c4-flamesec.webp?v=3" alt="FlameSec team at C4 competition" width="720" height="540" loading="lazy" />
         <figcaption><span class="chip">🏆 Competition</span><span class="cap">C4 Network Technology Challenge</span></figcaption>
       </figure>
       <figure class="card">
-        <img src="assets/life/defense.jpg?v=2" alt="PhD thesis defense" loading="lazy" />
+        <img src="assets/life/defense.webp?v=3" alt="PhD thesis defense" width="720" height="540" loading="lazy" />
         <figcaption><span class="chip">🤝 Academic Salon</span><span class="cap">Sketch-based network measurement</span></figcaption>
       </figure>
       <figure class="card">
-        <img src="assets/life/lab-work.jpg?v=2" alt="Daily work in the lab" loading="lazy" />
-        <figcaption><span class="chip">💻 Technical Practice</span><span class="cap">Hands-on Attack-Defense &amp; CTF</span></figcaption>
+        <img src="assets/life/lab-work.webp?v=3" alt="Daily work in the lab" width="720" height="540" loading="lazy" />
+        <figcaption><span class="chip">💻 Technical Practice</span><span class="cap">Hands-on attack-defense &amp; CTF</span></figcaption>
       </figure>
       <figure class="card">
-        <img src="assets/life/talk.jpg?v=2" alt="Research talk" loading="lazy" />
+        <img src="assets/life/talk.webp?v=3" alt="Research talk" width="720" height="540" loading="lazy" />
         <figcaption><span class="chip">🎤 Seminar</span><span class="cap">Seminar on research progress</span></figcaption>
       </figure>
       <figure class="card">
-        <img src="assets/life/dinner.jpg?v=2" alt="Lab dinner" loading="lazy" />
+        <img src="assets/life/dinner.webp?v=3" alt="Lab dinner" width="720" height="540" loading="lazy" />
         <figcaption><span class="chip">🍜 Dinner</span><span class="cap">Lab dinner at a Yangzhou restaurant</span></figcaption>
       </figure>
     </div>
@@ -431,11 +516,11 @@
     <div class="footer-main">
       <div class="footer-brand">
         <div class="footer-logo-wrap">
-          <img src="assets/nsos-lab-shield.png" alt="NSOS Lab" />
+          <img src="assets/nsos-lab-shield.png" alt="NSOS Lab" width="127" height="128" />
         </div>
         <div class="footer-brand-text">
           <strong>Networked Systems Observability &amp; Security Lab</strong>
-          <span>College of Information and Artificial Intelligence<br/>Yangzhou University<br/>Room 2503, Boxue Building, No.196 Huayang West Road<br/>Yangzhou, Jiangsu 225127, China</span>
+          <span>College of Information and Artificial Intelligence (College of Industrial Software)<br/>Yangzhou University<br/>Room 2503, Boxue Building, No.196 Huayang West Road<br/>Yangzhou, Jiangsu 225127, China</span>
         </div>
       </div>
       <div></div>
@@ -448,7 +533,7 @@
     <div class="footer-divider"><hr/></div>
     <div class="footer-map">
       <div class="footer-map-frame">
-        <iframe title="NSOS Lab location" src="https://www.openstreetmap.org/export/embed.html?bbox=119.3830%2C32.3389%2C119.3990%2C32.3469&layer=mapnik&marker=32.3429%2C119.3910" loading="lazy"></iframe>
+        <a href="https://www.openstreetmap.org/?mlat=32.3429&amp;mlon=119.3910#map=16/32.3429/119.3910" target="_blank" rel="noopener"><img src="assets/map-static.webp" width="512" height="320" alt="Map showing the NSOS Lab location at Yangzhou University" loading="lazy" /></a>
       </div>
       <div class="footer-map-meta">
         <span>📍 Map data &copy;</span>
@@ -476,8 +561,8 @@
   b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
 })();
 </script>
-<script data-goatcounter="https://nsos-lab.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-<script src="assets/viz-enhance.js?v=1"></script>
+<script data-goatcounter="https://nsos-lab.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script src="assets/viz-enhance.js?v=1" defer></script>
 <script>
 (function(){
   var canvas=document.getElementById('hero-net');

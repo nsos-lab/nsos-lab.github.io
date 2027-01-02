@@ -38,7 +38,7 @@
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
   body{
-    font-family:-apple-system,BlinkMacSystemFont,"Inter","Segoe UI","Helvetica Neue",Arial,sans-serif;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,sans-serif;
     color:var(--text);
     background:var(--bg);
     line-height:1.65;
@@ -130,7 +130,7 @@
   .section-inner{max-width:1100px;margin:0 auto}
   .section-kicker{
     font-size:13px;font-weight:700;letter-spacing:.14em;
-    color:var(--accent);text-transform:uppercase;margin-bottom:10px;
+    color:var(--accent);text-transform:uppercase;margin:0 0 10px;
   }
   .section-title{
     font-size:clamp(28px,3.2vw,40px);
@@ -171,7 +171,7 @@
   .team-group:last-child{margin-bottom:0}
   .team-group-title{
     font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
-    color:var(--text-soft);margin-bottom:18px;padding-bottom:10px;border-bottom:1px solid var(--border);
+    color:var(--text-soft);margin:0 0 18px;padding-bottom:10px;border-bottom:1px solid var(--border);
   }
   .team-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px}
   .member{
@@ -188,7 +188,7 @@
   }
   img.avatar{padding:0;border:1px solid var(--border)}
   .member-info{flex:1;min-width:0}
-  .member-name{font-weight:700;color:var(--navy);font-size:15px}
+  .member-name{font-weight:700;color:var(--navy);font-size:15px;margin:0}
   .member-role{font-size:13px;color:var(--text-soft);margin-top:2px}
   .member-interest{font-size:12px;color:var(--accent);margin-top:6px}
   .member-links{display:flex;gap:10px;margin-top:8px}
@@ -256,7 +256,7 @@
     transition:border-color .2s;
   }
   .pub:hover{border-color:var(--navy)}
-  .pub-title{font-weight:600;color:var(--navy);font-size:16px;line-height:1.4}
+  .pub-title{font-weight:600;color:var(--navy);font-size:16px;line-height:1.4;margin:0}
   .pub-title a:hover{color:var(--accent)}
   .pub-authors{font-size:14px;color:var(--text-soft);margin-top:6px}
   .pub-authors strong{color:var(--text);font-weight:600}
@@ -368,7 +368,7 @@
     border:1px solid rgba(78,205,196,.15);
     box-shadow:0 0 30px rgba(78,205,196,.06),inset 0 0 30px rgba(0,0,0,.3);
   }
-  .footer-map-frame iframe{display:block;width:100%;height:220px;border:none}
+  .footer-map-frame img{display:block;width:100%;height:auto;border:none}
   .footer-map-meta{
     margin-top:10px;font-size:12px;color:#475569;
     display:flex;align-items:center;gap:8px;
@@ -393,8 +393,98 @@
   }
 .skip-link{position:absolute;left:-9999px;top:0;z-index:9999;background:#0A2540;color:#fff;padding:10px 16px;border-radius:0 0 8px 0;font-size:14px;font-weight:600;text-decoration:none}
 .skip-link:focus{left:0}
+
+  /* 移动端关闭毛玻璃，省 GPU */
+  @media (max-width:720px){
+    .nav,.stat-modal,.obsv-legend{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+  }
 </style>
-<link rel="stylesheet" href="assets/viz-enhance.css?v=1" />
+<style>
+/* inlined viz-enhance (was assets/viz-enhance.css) */
+/* ============================================================
+   NSOS Lab — Shared Visual Enhancement Layer
+   Pure presentational. Never changes content or logo.
+   Loaded by all subpages (team / publications / research / daily).
+   ============================================================ */
+
+:root{
+  --viz-accent:#FF5E3A;
+  --viz-teal:#4ECDC4;
+  --viz-navy:#0A2540;
+}
+
+/* ---------- Hero: subtle animated glow orbs ---------- */
+.hero{position:relative;overflow:hidden}
+.hero-inner{position:relative;z-index:2}
+.viz-orb{position:absolute;border-radius:50%;filter:blur(70px);opacity:.45;pointer-events:none;z-index:1}
+.viz-orb-1{width:380px;height:380px;background:radial-gradient(circle,rgba(255,94,58,.5),transparent 70%);top:-120px;right:-80px;animation:vizFloat1 14s ease-in-out infinite}
+.viz-orb-2{width:340px;height:340px;background:radial-gradient(circle,rgba(78,205,196,.38),transparent 70%);bottom:-130px;left:-90px;animation:vizFloat2 18s ease-in-out infinite}
+@keyframes vizFloat1{0%,100%{transform:translate(0,0)}50%{transform:translate(-40px,40px)}}
+@keyframes vizFloat2{0%,100%{transform:translate(0,0)}50%{transform:translate(50px,-30px)}}
+
+/* ---------- Hero title gradient shimmer ---------- */
+.hero h1{position:relative;z-index:2}
+.hero h1 .accent{
+  background:linear-gradient(90deg,var(--viz-teal),var(--viz-accent),var(--viz-teal));
+  background-size:200% auto;-webkit-background-clip:text;background-clip:text;
+  color:transparent;animation:vizShine 5s linear infinite;
+}
+@keyframes vizShine{to{background-position:200% center}}
+
+/* ---------- Card 3D + lift base ---------- */
+.member,.pub,.qcard,.card,.phil,.tcard{
+  transform-style:preserve-3d;will-change:transform;
+  transition:transform .25s ease,box-shadow .3s,border-color .3s;
+}
+.member:hover,.pub:hover,.qcard:hover,.card:hover,.phil:hover,.tcard:hover{
+  box-shadow:0 20px 44px rgba(10,37,64,.14);
+}
+
+/* Glow sweep for white/elevated cards */
+.card.sweep,.phil.sweep,.member.sweep,.tcard.sweep{position:relative;overflow:hidden}
+.card.sweep::after,.phil.sweep::after,.member.sweep::after,.tcard.sweep::after{
+  content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;
+  background:linear-gradient(105deg,transparent,rgba(255,255,255,.65),transparent);
+  transform:skewX(-20deg);transition:left .7s ease;pointer-events:none;
+}
+.card.sweep:hover::after,.phil.sweep:hover::after,.member.sweep:hover::after,.tcard.sweep:hover::after{left:130%}
+
+/* ---------- Scroll reveal ---------- */
+.viz-reveal{opacity:0;transform:translateY(34px);
+  transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.viz-reveal.viz-visible{opacity:1;transform:translateY(0)}
+
+/* ---------- Nav scroll glow ---------- */
+.nav.scrolled{box-shadow:0 8px 30px rgba(10,37,64,.1)}
+
+/* ---------- Buttons ---------- */
+.btn-primary,.btn{position:relative;overflow:hidden}
+.btn-primary::before{
+  content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;
+  background:linear-gradient(100deg,transparent,rgba(255,255,255,.4),transparent);
+  transform:skewX(-20deg);animation:vizBtn 3.5s ease-in-out infinite}
+@keyframes vizBtn{0%,60%,100%{left:-80%}30%{left:140%}}
+
+/* ---------- Join grid backdrop ---------- */
+.join{position:relative;overflow:hidden}
+.join::before{
+  content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
+  background-size:40px 40px;
+  -webkit-mask-image:radial-gradient(ellipse at center,black,transparent 75%);
+  mask-image:radial-gradient(ellipse at center,black,transparent 75%);
+  pointer-events:none}
+.join-inner{position:relative;z-index:1}
+
+/* ---------- Back to top ---------- */
+#back-to-top:hover{box-shadow:0 6px 24px rgba(255,94,58,.4)}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .viz-reveal{opacity:1;transform:none}
+}
+</style>
 
 </head>
 <body>
@@ -404,7 +494,7 @@
 <nav class="nav">
   <div class="nav-inner">
     <a href="#" class="logo">
-      <img class="logo-mark" src="assets/nsos-lab-logo-hd.png" alt="NSOS Lab" />
+      <img class="logo-mark" src="assets/nsos-lab-logo-hd.webp" alt="NSOS Lab" width="596" height="120" />
     </a>
     <div class="nav-links">
       <a href="research.html">Research</a>
@@ -430,18 +520,18 @@
 <!-- ========== TEAM ========== -->
 <section id="team">
   <div class="section-inner">
-    <div class="section-kicker">Team</div>
+    <h2 class="section-kicker">People</h2>
     <p class="section-lead">
       A small, focused group working at the intersection of systems, security, and LLM agents.
     </p>
 
     <div class="team-group">
-      <div class="team-group-title">Principal Investigator</div>
+      <h3 class="team-group-title">Principal Investigator</h3>
       <div class="team-grid">
         <div class="member pi-featured">
-          <img class="avatar" src="assets/team/xuan-liu.jpg?v=3" alt="Xuan Liu" loading="lazy" />
+          <img class="avatar" src="assets/team/xuan-liu.jpg?v=3" alt="Xuan Liu" width="56" height="56" loading="lazy" />
           <div class="member-info">
-            <div class="member-name">Xuan Liu <span class="pi-badge">Senior Member, IEEE/CCF</span></div>
+            <h4 class="member-name">Xuan Liu <span class="pi-badge">IEEE Senior Member, CCF Senior Member</span></h4>
             <div class="member-role">Lecturer · Graduate Advisor · Ph.D. (Southeast University)</div>
             <div class="pi-affil">College of Information and Artificial Intelligence (College of Industrial Software),<br/>Yangzhou University, China</div>
             <div class="member-interest">Observability · Security</div>
@@ -462,12 +552,12 @@
     </div>
 
     <div class="team-group">
-      <div class="team-group-title">Collaborators</div>
+      <h3 class="team-group-title">Collaborators</h3>
       <div class="team-grid">
         <div class="member">
-          <img class="avatar" src="assets/team/xiang-chen.jpg?v=3" alt="Xiang Chen" loading="lazy" />
+          <img class="avatar" src="assets/team/xiang-chen.jpg?v=3" alt="Xiang Chen" width="56" height="56" loading="lazy" />
           <div class="member-info">
-            <div class="member-name">Xiang Chen</div>
+            <h4 class="member-name">Xiang Chen</h4>
             <div class="member-role">Zhejiang University, China</div>
             <div class="member-interest">Network Measurement · Network Security · LLMs</div>
             <div class="member-links">
@@ -477,9 +567,9 @@
           </div>
         </div>
         <div class="member">
-          <img class="avatar" src="assets/team/dezhang-kong.jpg?v=3" alt="Dezhang Kong" loading="lazy" />
+          <img class="avatar" src="assets/team/dezhang-kong.jpg?v=3" alt="Dezhang Kong" width="56" height="56" loading="lazy" />
           <div class="member-info">
-            <div class="member-name">Dezhang Kong</div>
+            <h4 class="member-name">Dezhang Kong</h4>
             <div class="member-role">Zhejiang University, China</div>
             <div class="member-interest">SDN Security · Agentic Systems · Network Security</div>
             <div class="member-links">
@@ -488,9 +578,9 @@
           </div>
         </div>
         <div class="member">
-          <img class="avatar" src="assets/team/xiaodong-zang.jpg?v=3" alt="Xiaodong Zang" loading="lazy" />
+          <img class="avatar" src="assets/team/xiaodong-zang.jpg?v=3" alt="Xiaodong Zang" width="56" height="56" loading="lazy" />
           <div class="member-info">
-            <div class="member-name">Xiaodong Zang</div>
+            <h4 class="member-name">Xiaodong Zang</h4>
             <div class="member-role">Qufu Normal University, China</div>
             <div class="member-interest">Network Attack &amp; Defense · Anomaly Detection</div>
             <div class="member-links">
@@ -502,12 +592,12 @@
     </div>
 
     <div class="team-group">
-      <div class="team-group-title">PhD Students</div>
+      <h3 class="team-group-title">PhD Students</h3>
       <div class="team-grid">
         <div class="member">
           <div class="avatar">FH</div>
           <div class="member-info">
-            <div class="member-name">Fangbo Hou</div>
+            <h4 class="member-name">Fangbo Hou</h4>
             <div class="member-role">Yangzhou University, China</div>
             <div class="member-interest">eBPF-based Defense for AI Agents</div>
           </div>
@@ -516,12 +606,12 @@
     </div>
 
     <div class="team-group">
-      <div class="team-group-title">Master Students</div>
+      <h3 class="team-group-title">Master's Students</h3>
       <div class="team-grid">
         <div class="member">
           <div class="avatar">HY</div>
           <div class="member-info">
-            <div class="member-name">Haoran Yin</div>
+            <h4 class="member-name">Haoran Yin</h4>
             <div class="member-role">Yangzhou University, China</div>
             <div class="member-interest">Attack Propagation in Multi-Agent Systems</div>
           </div>
@@ -529,7 +619,7 @@
         <div class="member">
           <div class="avatar">SC</div>
           <div class="member-info">
-            <div class="member-name">Shengyu Chu</div>
+            <h4 class="member-name">Shengyu Chu</h4>
             <div class="member-role">Yangzhou University, China</div>
             <div class="member-interest">Loop Attack Detection for Web Agents</div>
           </div>
@@ -537,7 +627,7 @@
         <div class="member">
           <div class="avatar">ZL</div>
           <div class="member-info">
-            <div class="member-name">Zhenghong Liu</div>
+            <h4 class="member-name">Zhenghong Liu</h4>
             <div class="member-role">Yangzhou University, China</div>
             <div class="member-interest">Skill-Level DoS Attack Detection</div>
           </div>
@@ -546,12 +636,12 @@
     </div>
 
     <div class="team-group">
-      <div class="team-group-title">Undergraduate Students</div>
+      <h3 class="team-group-title">Undergraduate Students</h3>
       <div class="team-grid">
         <div class="member">
           <div class="avatar">ZT</div>
           <div class="member-info">
-            <div class="member-name">Zhicheng Tan</div>
+            <h4 class="member-name">Zhicheng Tan</h4>
             <div class="member-role">Yangzhou University, China</div>
             <div class="member-interest">DoS Attack Detection for AI Agents</div>
           </div>
@@ -569,7 +659,7 @@
     <div class="footer-main">
       <div class="footer-brand">
         <div class="footer-logo-wrap">
-          <img src="assets/nsos-lab-shield.png" alt="NSOS Lab" />
+          <img src="assets/nsos-lab-shield.png" alt="NSOS Lab" width="127" height="128" />
         </div>
         <div class="footer-brand-text">
           <strong>Networked Systems Observability &amp; Security Lab</strong>
@@ -586,7 +676,7 @@
     <div class="footer-divider"><hr/></div>
     <div class="footer-map">
       <div class="footer-map-frame">
-        <iframe title="NSOS Lab location" src="https://www.openstreetmap.org/export/embed.html?bbox=119.3830%2C32.3389%2C119.3990%2C32.3469&layer=mapnik&marker=32.3429%2C119.3910" loading="lazy"></iframe>
+        <a href="https://www.openstreetmap.org/?mlat=32.3429&amp;mlon=119.3910#map=16/32.3429/119.3910" target="_blank" rel="noopener"><img src="assets/map-static.webp" width="512" height="320" alt="Map showing the NSOS Lab location at Yangzhou University" loading="lazy" /></a>
       </div>
       <div class="footer-map-meta">
         <span>📍 Map data &copy;</span>
@@ -614,8 +704,8 @@
   b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
 })();
 </script>
-<script data-goatcounter="https://nsos-lab.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-<script src="assets/viz-enhance.js?v=1"></script>
+<script data-goatcounter="https://nsos-lab.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script src="assets/viz-enhance.js?v=1" defer></script>
 <script>
 (function(){
   var canvas=document.getElementById('hero-net');
